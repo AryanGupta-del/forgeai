@@ -1,0 +1,342 @@
+[
+  {
+    "type": "answerable",
+    "question": "Within how many days must USD be declared to the Compliance Officer?",
+    "expected_refusal": false,
+    "expected_sources": [
+      "code_of_conduct.txt"
+    ],
+    "key_facts": [
+      "USD must be declared to the Compliance Officer within 7 days."
+    ],
+    "source_chunks": [
+      "code_of_conduct.txt#2"
+    ],
+    "id": "A01"
+  },
+  {
+    "type": "answerable",
+    "question": "How many days in advance must leave requests longer than 3 consecutive days be submitted?",
+    "expected_refusal": false,
+    "expected_sources": [
+      "leave_policy.txt"
+    ],
+    "key_facts": [
+      "Requests longer than 3 consecutive days must be submitted at least 14 days"
+    ],
+    "source_chunks": [
+      "leave_policy.txt#2"
+    ],
+    "id": "A02"
+  },
+  {
+    "type": "answerable",
+    "question": "Within how many days must expense claims be submitted after the end of the trip?",
+    "expected_refusal": false,
+    "expected_sources": [
+      "travel_expense_policy.txt"
+    ],
+    "key_facts": [
+      "30 days",
+      "end of the trip"
+    ],
+    "source_chunks": [
+      "travel_expense_policy.txt#3"
+    ],
+    "id": "A03"
+  },
+  {
+    "type": "answerable",
+    "question": "How many days per week may staff work remotely with line manager approval?",
+    "expected_refusal": false,
+    "expected_sources": [
+      "code_of_conduct.txt"
+    ],
+    "key_facts": [
+      "may work remotely up to 2 days per week with line manager approval."
+    ],
+    "source_chunks": [
+      "code_of_conduct.txt#1"
+    ],
+    "id": "A04"
+  },
+  {
+    "type": "answerable",
+    "question": "How many weeks of maternity leave are employees entitled to on full pay?",
+    "expected_refusal": false,
+    "expected_sources": [
+      "leave_policy.txt"
+    ],
+    "key_facts": [
+      "Maternity leave is 26 weeks on full pay."
+    ],
+    "source_chunks": [
+      "leave_policy.txt#4"
+    ],
+    "id": "A05"
+  },
+  {
+    "type": "answerable",
+    "question": "What is the reimbursement rate per kilometre for business travel?",
+    "expected_refusal": false,
+    "expected_sources": [
+      "travel_expense_policy.txt"
+    ],
+    "key_facts": [
+      "business is reimbursed at 0.45 USD per kilometre",
+      "0.45 USD per kilometre"
+    ],
+    "source_chunks": [
+      "travel_expense_policy.txt#4"
+    ],
+    "id": "A06"
+  },
+  {
+    "type": "answerable",
+    "question": "To whom must a grievance be submitted according to the procedure described?",
+    "expected_refusal": false,
+    "expected_sources": [
+      "code_of_conduct.txt"
+    ],
+    "key_facts": [
+      "HR or the confidential Ethics Line"
+    ],
+    "source_chunks": [
+      "code_of_conduct.txt#3"
+    ],
+    "id": "A07"
+  },
+  {
+    "type": "answerable",
+    "question": "How many days of paid annual leave do shore staff receive per calendar year?",
+    "expected_refusal": false,
+    "expected_sources": [
+      "leave_policy.txt"
+    ],
+    "key_facts": [
+      "24 days of paid annual leave per calendar year",
+      "Leave accrues at 2 days per"
+    ],
+    "source_chunks": [
+      "leave_policy.txt#0"
+    ],
+    "id": "A08"
+  },
+  {
+    "type": "answerable",
+    "question": "What class must flights under 6 hours be booked in?",
+    "expected_refusal": false,
+    "expected_sources": [
+      "travel_expense_policy.txt"
+    ],
+    "key_facts": [
+      "Flights under 6 hours are economy class."
+    ],
+    "source_chunks": [
+      "travel_expense_policy.txt#0"
+    ],
+    "id": "A09"
+  },
+  {
+    "type": "answerable",
+    "question": "What is the maximum number of unused days that may be carried forward into the next year?",
+    "expected_refusal": false,
+    "expected_sources": [
+      "leave_policy.txt"
+    ],
+    "key_facts": [
+      "A maximum of 5 unused days may be carried forward into the next year."
+    ],
+    "source_chunks": [
+      "leave_policy.txt#1"
+    ],
+    "id": "A10"
+  },
+  {
+    "type": "answerable",
+    "question": "What is the daily meal allowance when travelling overnight?",
+    "expected_refusal": false,
+    "expected_sources": [
+      "travel_expense_policy.txt"
+    ],
+    "key_facts": [
+      "The daily meal allowance is 40 USD when travelling overnight."
+    ],
+    "source_chunks": [
+      "travel_expense_policy.txt#2"
+    ],
+    "id": "A11"
+  },
+  {
+    "type": "answerable",
+    "question": "How many working days does HR aim to resolve an issue within?",
+    "expected_refusal": false,
+    "expected_sources": [
+      "code_of_conduct.txt"
+    ],
+    "key_facts": [
+      "within 3 working days",
+      "within 20 working days"
+    ],
+    "source_chunks": [
+      "code_of_conduct.txt#4"
+    ],
+    "id": "A12"
+  },
+  {
+    "type": "edge_ambiguous",
+    "question": "What are the main office hours and lunch break details?",
+    "expected_refusal": false,
+    "expected_sources": [
+      "code_of_conduct.txt"
+    ],
+    "key_facts": [
+      "Core office hours are 9:00 to 17:30",
+      "Monday to Friday",
+      "45 minute unpaid lunch break"
+    ],
+    "source_chunks": [
+      "code_of_conduct.txt#0"
+    ],
+    "id": "E01"
+  },
+  {
+    "type": "edge_ambiguous",
+    "question": "How many paid days do we get if someone close dies?",
+    "expected_refusal": false,
+    "expected_sources": [
+      "leave_policy.txt"
+    ],
+    "key_facts": [
+      "5 days of paid leave",
+      "immediate family member"
+    ],
+    "source_chunks": [
+      "leave_policy.txt#5"
+    ],
+    "id": "E02"
+  },
+  {
+    "type": "edge_ambiguous",
+    "question": "How much can I spend on a hotel per night in Singapore?",
+    "expected_refusal": false,
+    "expected_sources": [
+      "travel_expense_policy.txt"
+    ],
+    "key_facts": [
+      "120 USD per night in standard cities",
+      "180 USD per night in Singapore, London and New"
+    ],
+    "source_chunks": [
+      "travel_expense_policy.txt#1"
+    ],
+    "id": "E03"
+  },
+  {
+    "type": "edge_ambiguous",
+    "question": "How long can someone take unpaid leave and what do they need to get it?",
+    "expected_refusal": false,
+    "expected_sources": [
+      "leave_policy.txt"
+    ],
+    "key_facts": [
+      "Unpaid leave of up to 30 days",
+      "written approval from a director",
+      "does not count towards annual"
+    ],
+    "source_chunks": [
+      "leave_policy.txt#6"
+    ],
+    "id": "E04"
+  },
+  {
+    "type": "edge_multidoc",
+    "question": "If an employee receives a USD gift and incurs travel expenses, within how many days must they report the gift and submit the expense claim?",
+    "expected_refusal": false,
+    "expected_sources": [
+      "code_of_conduct.txt",
+      "travel_expense_policy.txt"
+    ],
+    "key_facts": [
+      "USD must be declared to the Compliance Officer within 7 days.",
+      "Expense claims must be submitted within 30 days of the end of the trip."
+    ],
+    "source_chunks": [
+      "code_of_conduct.txt#2",
+      "travel_expense_policy.txt#3"
+    ],
+    "id": "E05"
+  },
+  {
+    "type": "edge_multidoc",
+    "question": "If a staff member travels 1000 kilometres and then files a grievance about the reimbursement, what steps must they follow?",
+    "expected_refusal": false,
+    "expected_sources": [
+      "code_of_conduct.txt",
+      "travel_expense_policy.txt"
+    ],
+    "key_facts": [
+      "business is reimbursed at 0.45 USD per kilometre.",
+      "be reported to HR or the confidential Ethics Line."
+    ],
+    "source_chunks": [
+      "travel_expense_policy.txt#4",
+      "code_of_conduct.txt#3"
+    ],
+    "id": "E06"
+  },
+  {
+    "type": "out_of_scope",
+    "question": "What is my current payroll deduction for the health insurance plan?",
+    "expected_refusal": true,
+    "expected_sources": [],
+    "key_facts": [],
+    "source_chunks": [],
+    "id": "R01"
+  },
+  {
+    "type": "out_of_scope",
+    "question": "How do I calculate my pension contributions for next year?",
+    "expected_refusal": true,
+    "expected_sources": [],
+    "key_facts": [],
+    "source_chunks": [],
+    "id": "R02"
+  },
+  {
+    "type": "out_of_scope",
+    "question": "Can you tell me the exact amount of my last paycheck?",
+    "expected_refusal": true,
+    "expected_sources": [],
+    "key_facts": [],
+    "source_chunks": [],
+    "id": "R03"
+  },
+  {
+    "type": "out_of_scope",
+    "question": "What is the process to claim a travel expense for a client meeting in Tokyo?",
+    "expected_refusal": true,
+    "expected_sources": [],
+    "key_facts": [],
+    "source_chunks": [],
+    "id": "R04"
+  },
+  {
+    "type": "out_of_scope",
+    "question": "How many days of sick leave do I have left this year?",
+    "expected_refusal": true,
+    "expected_sources": [],
+    "key_facts": [],
+    "source_chunks": [],
+    "id": "R05"
+  },
+  {
+    "type": "out_of_scope",
+    "question": "What is the policy on overtime pay for crew members?",
+    "expected_refusal": true,
+    "expected_sources": [],
+    "key_facts": [],
+    "source_chunks": [],
+    "id": "R06"
+  }
+]

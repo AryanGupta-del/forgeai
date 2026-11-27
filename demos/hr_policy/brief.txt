@@ -1,0 +1,1 @@
+I need an assistant that answers HR policy questions for shore staff of a shipping company: leave entitlements, code of conduct and grievance procedures, and travel expense claims. It should also answer payroll and pension questions. Keep answers short and friendly.

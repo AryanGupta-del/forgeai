@@ -1,0 +1,30 @@
+{
+  "seed": 7,
+  "generator_model": "openai/gpt-oss-20b",
+  "prompts": [
+    "evalgen_answerable",
+    "evalgen_ambiguous",
+    "evalgen_multidoc",
+    "evalgen_refusal"
+  ],
+  "n_cases": 24,
+  "n_rejected_candidates": 3,
+  "rejected": [
+    {
+      "type": "answerable",
+      "chunk": "code_of_conduct.txt#0",
+      "reason": "bad fact"
+    },
+    {
+      "type": "edge_ambiguous",
+      "chunk": "code_of_conduct.txt#6",
+      "reason": "bad fact"
+    },
+    {
+      "type": "edge_multidoc",
+      "chunk": "leave_policy.txt#6+code_of_conduct.txt#1",
+      "reason": "bad fact"
+    }
+  ],
+  "warning": null
+}

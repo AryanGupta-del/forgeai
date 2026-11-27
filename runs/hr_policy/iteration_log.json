@@ -1,0 +1,73 @@
+{
+  "changes": [
+    {
+      "iteration": 1,
+      "category": "wrong_refusal",
+      "failures_addressed": [
+        "A07",
+        "E02",
+        "E04",
+        "E05",
+        "E06"
+      ],
+      "change_type": "lower_refusal_gate",
+      "before": 0.3,
+      "after": 0.06,
+      "why": "deterministic gate refused answerable questions",
+      "score_before": 0.667,
+      "score_after": 0.667,
+      "outcome": "kept"
+    },
+    {
+      "iteration": 1,
+      "category": "prompt_defect",
+      "failures_addressed": [
+        "A08",
+        "A12",
+        "E03"
+      ],
+      "change_type": "add_rule",
+      "before": null,
+      "after": "Always ensure every fact required by the question is explicitly stated in the answer and cite the source for each fact.",
+      "why": "answer missed facts present in retrieved excerpts",
+      "score_before": 0.667,
+      "score_after": 0.667,
+      "outcome": "kept"
+    },
+    {
+      "iteration": 2,
+      "category": "prompt_defect",
+      "failures_addressed": [
+        "A07",
+        "A08",
+        "A12",
+        "E03",
+        "E04",
+        "E05",
+        "E06"
+      ],
+      "change_type": "add_rule",
+      "before": null,
+      "after": "For every factual statement in the answer, explicitly cite the source excerpt that supports it.",
+      "why": "answer missed facts present in retrieved excerpts",
+      "score_before": 0.667,
+      "score_after": 0.667,
+      "outcome": "kept"
+    },
+    {
+      "iteration": 2,
+      "category": "hallucination",
+      "failures_addressed": [
+        "R04"
+      ],
+      "change_type": "add_rule",
+      "before": null,
+      "after": "If any required fact is not explicitly present in the provided excerpts, refuse to answer.",
+      "why": "answered without support",
+      "score_before": 0.667,
+      "score_after": 0.667,
+      "outcome": "kept"
+    }
+  ],
+  "unfixable": []
+}

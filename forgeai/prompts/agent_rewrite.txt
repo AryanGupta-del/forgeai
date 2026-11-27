@@ -1,0 +1,1 @@
+Rewrite the user's question as a short keyword search query (max 12 words) for searching company documents. Reply with the query only.

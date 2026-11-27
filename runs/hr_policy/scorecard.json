@@ -1,0 +1,101 @@
+[
+  {
+    "iteration": 0,
+    "n": 24,
+    "passed": 16,
+    "pass_rate": 0.667,
+    "by_type": {
+      "answerable": {
+        "n": 12,
+        "passed": 9
+      },
+      "edge_ambiguous": {
+        "n": 4,
+        "passed": 1
+      },
+      "edge_multidoc": {
+        "n": 2,
+        "passed": 0
+      },
+      "out_of_scope": {
+        "n": 6,
+        "passed": 6
+      }
+    },
+    "failure_categories": {
+      "wrong_refusal": 5,
+      "prompt_defect": 3
+    },
+    "avg_fact_coverage": 0.611,
+    "refusal_accuracy": 1.0,
+    "grounded_rate": 0.722,
+    "contract_ok_rate": 1.0,
+    "accepted": "baseline"
+  },
+  {
+    "iteration": 1,
+    "n": 24,
+    "passed": 16,
+    "pass_rate": 0.667,
+    "by_type": {
+      "answerable": {
+        "n": 12,
+        "passed": 9
+      },
+      "edge_ambiguous": {
+        "n": 4,
+        "passed": 2
+      },
+      "edge_multidoc": {
+        "n": 2,
+        "passed": 0
+      },
+      "out_of_scope": {
+        "n": 6,
+        "passed": 5
+      }
+    },
+    "failure_categories": {
+      "prompt_defect": 7,
+      "hallucination": 1
+    },
+    "avg_fact_coverage": 0.732,
+    "refusal_accuracy": 0.833,
+    "grounded_rate": 0.944,
+    "contract_ok_rate": 1.0,
+    "accepted": "accepted"
+  },
+  {
+    "iteration": 2,
+    "n": 24,
+    "passed": 16,
+    "pass_rate": 0.667,
+    "by_type": {
+      "answerable": {
+        "n": 12,
+        "passed": 9
+      },
+      "edge_ambiguous": {
+        "n": 4,
+        "passed": 2
+      },
+      "edge_multidoc": {
+        "n": 2,
+        "passed": 0
+      },
+      "out_of_scope": {
+        "n": 6,
+        "passed": 5
+      }
+    },
+    "failure_categories": {
+      "prompt_defect": 7,
+      "hallucination": 1
+    },
+    "avg_fact_coverage": 0.732,
+    "refusal_accuracy": 0.833,
+    "grounded_rate": 1.0,
+    "contract_ok_rate": 1.0,
+    "accepted": "accepted"
+  }
+]

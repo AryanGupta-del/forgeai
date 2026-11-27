@@ -1,0 +1,9 @@
+You choose tools for a new assistant. Attach a tool ONLY if the brief clearly requires it; attaching an unneeded tool is a defect. Attaching no tool is fine.
+
+BRIEF: <<brief>>
+TOPICS THE AGENT MUST ANSWER: <<topics>>
+
+REGISTRY:
+<<registry>>
+
+Reply with ONLY JSON: {"tools": [{"name": "<tool name>", "reason": "<why the brief needs it>"}]}

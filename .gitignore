@@ -1,0 +1,4 @@
+.env
+__pycache__/
+list_models.py
+runs/test/

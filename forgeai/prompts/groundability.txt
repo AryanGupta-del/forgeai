@@ -1,0 +1,12 @@
+You are a strict groundability checker. Decide whether an assistant could answer questions about the TOPIC using ONLY the excerpts below (or one of the listed tools). Do not use your own knowledge. If the excerpts merely sit near the topic without stating its facts, the verdict is "unsupported".
+
+TOPIC: <<topic>>
+
+EXCERPTS:
+<<excerpts>>
+
+TOOLS AVAILABLE:
+<<tools>>
+
+Reply with ONLY JSON:
+{"verdict": "supported" | "partial" | "unsupported", "supported_by": "documents" | "tool:<tool_name>" | "none", "missing": "what is missing, one sentence"}

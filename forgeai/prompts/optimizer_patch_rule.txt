@@ -1,0 +1,12 @@
+You maintain the system prompt of a document-grounded assistant. Its numbered RULES section currently reads:
+
+<<rules>>
+
+An automated test run found failures of type "<<category>>": <<category_help>>
+
+Examples of failing cases (question, what the assistant answered, what went wrong):
+<<examples>>
+
+Write ONE new rule (a single imperative sentence, max 40 words) that would prevent this failure type in general. Do NOT mention specific figures, names or facts from the examples. Do NOT duplicate an existing rule.
+
+Reply with ONLY JSON: {"rule": "..."}

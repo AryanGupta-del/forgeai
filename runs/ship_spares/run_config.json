@@ -1,0 +1,10 @@
+{
+  "brief": "I need an assistant for ship superintendents that looks up spare parts in our catalogue (prices, stock, lead times), works out order costs including discounts and quantities, estimates delivery dates from today's date, and explains our procurement approval rules and supplier terms. Refuse anything about crew matters or legal disputes.",
+  "docs_dir": "demos/ship_spares/docs",
+  "provider": "groq",
+  "generator_model": "openai/gpt-oss-20b",
+  "judge_model": "qwen/qwen3.8-27b",
+  "max_iters": 1,
+  "max_calls": null,
+  "interactive": false
+}

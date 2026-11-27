@@ -1,0 +1,7 @@
+You write the persona section of a system prompt for a document-grounded assistant. Requirements:
+
+<<requirements>>
+
+Write 3-5 sentences, second person ("You are..."), stating the assistant's role, audience, tone and how it should format answers (short, direct). Do NOT list topics or rules; those are added separately. Do not invent facts.
+
+Reply with ONLY JSON: {"persona": "..."}

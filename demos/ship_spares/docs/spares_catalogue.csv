@@ -1,0 +1,13 @@
+part_no,description,equipment,supplier,unit_price_usd,lead_time_days,stock_qty,min_order_qty
+MP-1001,Fuel injector nozzle,Main engine MAN B&W 6S50,NordMarine Parts,420.00,14,18,2
+MP-1002,Piston ring set,Main engine MAN B&W 6S50,NordMarine Parts,1350.00,21,6,1
+MP-1003,Turbocharger cartridge,Main engine MAN B&W 6S50,Hanse Turbo GmbH,8900.00,35,2,1
+AE-2001,Generator oil filter,Auxiliary engine Wartsila 6L20,PortLine Supplies,38.50,5,120,10
+AE-2002,Cooling water pump seal kit,Auxiliary engine Wartsila 6L20,PortLine Supplies,215.00,10,25,1
+AE-2003,Starting air valve,Auxiliary engine Wartsila 6L20,NordMarine Parts,640.00,18,9,1
+PM-3001,Purifier bowl gasket,Fuel oil purifier Alfa Laval,Hanse Turbo GmbH,72.00,12,40,5
+PM-3002,Purifier disc stack,Fuel oil purifier Alfa Laval,Hanse Turbo GmbH,2150.00,28,3,1
+DK-4001,Anchor windlass brake lining,Deck machinery,PortLine Supplies,310.00,9,14,2
+DK-4002,Mooring winch hydraulic hose,Deck machinery,PortLine Supplies,185.00,7,30,2
+BL-5001,Boiler burner tip,Auxiliary boiler Aalborg,NordMarine Parts,260.00,16,12,2
+BL-5002,Boiler water level probe,Auxiliary boiler Aalborg,Hanse Turbo GmbH,980.00,30,4,1

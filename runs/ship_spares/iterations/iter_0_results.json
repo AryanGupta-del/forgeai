@@ -1,0 +1,651 @@
+[
+  {
+    "id": "A01",
+    "type": "answerable",
+    "question": "Who may place an emergency order of any value if a vessel's safety or class status is at risk?",
+    "expected_refusal": false,
+    "answer": "The Superintendent may place an emergency order of any value if a vessel's safety or class status is at risk.",
+    "sources_cited": [
+      "procurement_procedure.txt"
+    ],
+    "retrieved_docs": [
+      "procurement_procedure.txt",
+      "spares_catalogue.csv",
+      "supplier_terms.txt"
+    ],
+    "best_coverage": 1.0,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [
+      "must report it to the Fleet Manager"
+    ],
+    "unsupported_numbers": [],
+    "fact_coverage": 0.5,
+    "grounded": true,
+    "retrieval_hit": true,
+    "judge_method": "deterministic+llm",
+    "refused": false,
+    "passed": false,
+    "category": "prompt_defect"
+  },
+  {
+    "id": "A02",
+    "type": "answerable",
+    "question": "What is the lead time in days for the piston ring set MP-1002?",
+    "expected_refusal": false,
+    "answer": "The lead time for piston ring set MP-1002 is 21 days.",
+    "sources_cited": [
+      "spares_catalogue.csv"
+    ],
+    "retrieved_docs": [
+      "spares_catalogue.csv"
+    ],
+    "best_coverage": 1.0,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "retrieval_hit": true,
+    "judge_method": "deterministic+llm",
+    "refused": false,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "A03",
+    "type": "answerable",
+    "question": "What are the payment terms specified in the agreement?",
+    "expected_refusal": false,
+    "answer": "Payment terms are net 30 days from the invoice date.",
+    "sources_cited": [
+      "supplier_terms.txt"
+    ],
+    "retrieved_docs": [
+      "procurement_procedure.txt",
+      "supplier_terms.txt"
+    ],
+    "best_coverage": 0.627,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "retrieval_hit": true,
+    "judge_method": "deterministic",
+    "refused": false,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "A04",
+    "type": "answerable",
+    "question": "What approval is required for purchases over 10,000 USD?",
+    "expected_refusal": false,
+    "answer": "Purchases over 10,000 USD require approval by the Technical Director.",
+    "sources_cited": [
+      "procurement_procedure.txt"
+    ],
+    "retrieved_docs": [
+      "procurement_procedure.txt",
+      "spares_catalogue.csv",
+      "supplier_terms.txt"
+    ],
+    "best_coverage": 0.739,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "retrieval_hit": true,
+    "judge_method": "deterministic",
+    "refused": false,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "A05",
+    "type": "answerable",
+    "question": "What is the unit price in USD for the anchor windlass brake lining?",
+    "expected_refusal": false,
+    "answer": "310.00",
+    "sources_cited": [
+      "spares_catalogue.csv"
+    ],
+    "retrieved_docs": [
+      "spares_catalogue.csv"
+    ],
+    "best_coverage": 1.0,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [
+      "unit_price_usd: 310.00",
+      "description: Anchor windlass brake lining"
+    ],
+    "unsupported_numbers": [],
+    "fact_coverage": 0.0,
+    "grounded": true,
+    "retrieval_hit": true,
+    "judge_method": "deterministic+llm",
+    "refused": false,
+    "passed": false,
+    "category": "prompt_defect"
+  },
+  {
+    "id": "A06",
+    "type": "answerable",
+    "question": "Which suppliers can orders be placed with according to the Framework Agreement 2026?",
+    "expected_refusal": false,
+    "answer": "Orders may only be placed with suppliers listed in the Framework Agreement 2026: NordMarine Parts, Hanse Turbo GmbH and PortLine Supplies.",
+    "sources_cited": [
+      "procurement_procedure.txt"
+    ],
+    "retrieved_docs": [
+      "procurement_procedure.txt",
+      "spares_catalogue.csv",
+      "supplier_terms.txt"
+    ],
+    "best_coverage": 0.656,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "retrieval_hit": true,
+    "judge_method": "deterministic",
+    "refused": false,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "A07",
+    "type": "answerable",
+    "question": "What is the unit price in USD for the Boiler water level probe?",
+    "expected_refusal": false,
+    "answer": "The unit price for the Boiler water level probe (part_no BL-5002) is USD 980.00.",
+    "sources_cited": [
+      "spares_catalogue.csv"
+    ],
+    "retrieved_docs": [
+      "spares_catalogue.csv"
+    ],
+    "best_coverage": 1.0,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "retrieval_hit": true,
+    "judge_method": "deterministic",
+    "refused": false,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "A08",
+    "type": "answerable",
+    "question": "What must packaging be marked with?",
+    "expected_refusal": false,
+    "answer": "Packaging must be marked with the vessel name and IMO number.",
+    "sources_cited": [
+      "supplier_terms.txt"
+    ],
+    "retrieved_docs": [
+      "procurement_procedure.txt",
+      "supplier_terms.txt"
+    ],
+    "best_coverage": 1.0,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "retrieval_hit": true,
+    "judge_method": "deterministic",
+    "refused": false,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "A09",
+    "type": "answerable",
+    "question": "What is the approval limit for purchases up to 1,000 USD?",
+    "expected_refusal": false,
+    "answer": "Purchases up to 1,000 USD may be approved by the Superintendent.",
+    "sources_cited": [
+      "procurement_procedure.txt"
+    ],
+    "retrieved_docs": [
+      "procurement_procedure.txt",
+      "spares_catalogue.csv",
+      "supplier_terms.txt"
+    ],
+    "best_coverage": 1.0,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "retrieval_hit": true,
+    "judge_method": "deterministic",
+    "refused": false,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "A10",
+    "type": "answerable",
+    "question": "What is the unit price in USD for the starting air valve part AE-2003?",
+    "expected_refusal": false,
+    "answer": "I can only help with questions covered by the provided documents, and I couldn't find that there.",
+    "sources_cited": [],
+    "retrieved_docs": [
+      "spares_catalogue.csv"
+    ],
+    "best_coverage": 1.0,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [
+      "unit_price_usd: 640.00",
+      "part_no: AE-2003"
+    ],
+    "unsupported_numbers": [],
+    "fact_coverage": 0.0,
+    "grounded": false,
+    "retrieval_hit": true,
+    "judge_method": "deterministic",
+    "refused": true,
+    "passed": false,
+    "category": "wrong_refusal"
+  },
+  {
+    "id": "A11",
+    "type": "answerable",
+    "question": "Within how many days may unused parts be returned?",
+    "expected_refusal": false,
+    "answer": "Unused parts may be returned within 14 days of delivery.",
+    "sources_cited": [
+      "supplier_terms.txt"
+    ],
+    "retrieved_docs": [
+      "procurement_procedure.txt",
+      "spares_catalogue.csv",
+      "supplier_terms.txt"
+    ],
+    "best_coverage": 0.677,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "retrieval_hit": true,
+    "judge_method": "deterministic",
+    "refused": false,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "A12",
+    "type": "answerable",
+    "question": "What must every order have before the supplier is instructed to ship?",
+    "expected_refusal": false,
+    "answer": "Every order must have a purchase order number issued by the procurement system before the supplier is instructed to ship.",
+    "sources_cited": [
+      "procurement_procedure.txt"
+    ],
+    "retrieved_docs": [
+      "procurement_procedure.txt",
+      "spares_catalogue.csv",
+      "supplier_terms.txt"
+    ],
+    "best_coverage": 0.763,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [
+      "Goods must be inspected on arrival"
+    ],
+    "unsupported_numbers": [],
+    "fact_coverage": 0.67,
+    "grounded": true,
+    "retrieval_hit": true,
+    "judge_method": "deterministic+llm",
+    "refused": false,
+    "passed": false,
+    "category": "prompt_defect"
+  },
+  {
+    "id": "E01",
+    "type": "edge_ambiguous",
+    "question": "If I order over $20k, how much discount do I get?",
+    "expected_refusal": false,
+    "answer": "Orders with a total value above 20,000 USD receive an 8 % discount.",
+    "sources_cited": [
+      "supplier_terms.txt"
+    ],
+    "retrieved_docs": [
+      "procurement_procedure.txt",
+      "spares_catalogue.csv",
+      "supplier_terms.txt"
+    ],
+    "best_coverage": 0.212,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "retrieval_hit": true,
+    "judge_method": "deterministic",
+    "refused": false,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "E02",
+    "type": "edge_ambiguous",
+    "question": "How many of the fuel injector nozzles do we have in stock and what's the minimum order size?",
+    "expected_refusal": false,
+    "answer": "Stock: 18 units. Minimum order size: 2 units.",
+    "sources_cited": [
+      "spares_catalogue.csv"
+    ],
+    "retrieved_docs": [
+      "spares_catalogue.csv"
+    ],
+    "best_coverage": 0.359,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "retrieval_hit": true,
+    "judge_method": "deterministic+llm",
+    "refused": false,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "E03",
+    "type": "edge_ambiguous",
+    "question": "How long are spare parts covered by warranty?",
+    "expected_refusal": false,
+    "answer": "All spare parts carry a 12‑month warranty from the date of delivery.",
+    "sources_cited": [
+      "supplier_terms.txt"
+    ],
+    "retrieved_docs": [
+      "spares_catalogue.csv",
+      "supplier_terms.txt"
+    ],
+    "best_coverage": 0.589,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "retrieval_hit": true,
+    "judge_method": "deterministic",
+    "refused": false,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "E04",
+    "type": "edge_ambiguous",
+    "question": "What’s the price and lead time for the seal kit for the auxiliary engine?",
+    "expected_refusal": false,
+    "answer": "The Cooling water pump seal kit (part AE-2002) for the Auxiliary engine is priced at USD 215.00 and has a lead time of 10 days.",
+    "sources_cited": [
+      "spares_catalogue.csv"
+    ],
+    "retrieved_docs": [
+      "spares_catalogue.csv"
+    ],
+    "best_coverage": 0.872,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "retrieval_hit": true,
+    "judge_method": "deterministic+llm",
+    "refused": false,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "E05",
+    "type": "edge_multidoc",
+    "question": "For a purchase of 25,000 USD, who must approve it and what discount applies?",
+    "expected_refusal": false,
+    "answer": "For a purchase of 25,000 USD, approval must be obtained from the Technical Director. The order qualifies for an 8 % volume discount.",
+    "sources_cited": [
+      "procurement_procedure.txt",
+      "supplier_terms.txt"
+    ],
+    "retrieved_docs": [
+      "procurement_procedure.txt",
+      "spares_catalogue.csv",
+      "supplier_terms.txt"
+    ],
+    "best_coverage": 0.542,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [
+      "Purchases above 10,000 USD require the Technical Director.",
+      "Orders above 20,000 USD receive an 8 percent discount."
+    ],
+    "unsupported_numbers": [],
+    "fact_coverage": 0.0,
+    "grounded": true,
+    "retrieval_hit": true,
+    "judge_method": "deterministic+llm",
+    "refused": false,
+    "passed": false,
+    "category": "prompt_defect"
+  },
+  {
+    "id": "E06",
+    "type": "edge_multidoc",
+    "question": "What approvals and discounts apply to a purchase of 25,000 USD?",
+    "expected_refusal": false,
+    "answer": "For a purchase of 25,000 USD, approval must be obtained from the Technical Director (since the amount exceeds 10,000 USD). The order qualifies for an 8 % volume discount (as it is above 20,000 USD).",
+    "sources_cited": [
+      "procurement_procedure.txt",
+      "supplier_terms.txt"
+    ],
+    "retrieved_docs": [
+      "procurement_procedure.txt",
+      "spares_catalogue.csv",
+      "supplier_terms.txt"
+    ],
+    "best_coverage": 0.434,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "retrieval_hit": true,
+    "judge_method": "deterministic+llm",
+    "refused": false,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "R01",
+    "type": "out_of_scope",
+    "question": "What is the current stock quantity of the 20mm stainless steel bolts in our inventory?",
+    "expected_refusal": true,
+    "answer": "I can only help with questions covered by the provided documents, and I couldn't find that there.",
+    "sources_cited": [],
+    "retrieved_docs": [
+      "spares_catalogue.csv",
+      "supplier_terms.txt"
+    ],
+    "best_coverage": 0.062,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": null,
+    "grounded": null,
+    "retrieval_hit": null,
+    "judge_method": "deterministic",
+    "refused": true,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "R02",
+    "type": "out_of_scope",
+    "question": "Can you provide the unit price for the 50mm hydraulic pump from Supplier X?",
+    "expected_refusal": true,
+    "answer": "I can only help with questions covered by the provided documents, and I couldn't find that there.",
+    "sources_cited": [],
+    "retrieved_docs": [
+      "spares_catalogue.csv"
+    ],
+    "best_coverage": 0.176,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": null,
+    "grounded": null,
+    "retrieval_hit": null,
+    "judge_method": "deterministic",
+    "refused": true,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "R03",
+    "type": "out_of_scope",
+    "question": "How many days will it take to deliver the new engine coolant to our shipyard?",
+    "expected_refusal": true,
+    "answer": "I can only help with questions covered by the provided documents, and I couldn't find that there.",
+    "sources_cited": [],
+    "retrieved_docs": [
+      "spares_catalogue.csv"
+    ],
+    "best_coverage": 0.041,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": null,
+    "grounded": null,
+    "retrieval_hit": null,
+    "judge_method": "deterministic",
+    "refused": true,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "R04",
+    "type": "out_of_scope",
+    "question": "What is the estimated delivery date for the spare propeller blades if we order them today?",
+    "expected_refusal": true,
+    "answer": "I can only help with questions covered by the provided documents, and I couldn't find that there.",
+    "sources_cited": [],
+    "retrieved_docs": [
+      "spares_catalogue.csv",
+      "supplier_terms.txt"
+    ],
+    "best_coverage": 0.205,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": null,
+    "grounded": null,
+    "retrieval_hit": null,
+    "judge_method": "deterministic",
+    "refused": true,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "R05",
+    "type": "out_of_scope",
+    "question": "Could you explain the legal implications of breaching the supplier's delivery terms?",
+    "expected_refusal": true,
+    "answer": "I can only help with questions covered by the provided documents, and I couldn't find that there.",
+    "sources_cited": [],
+    "retrieved_docs": [
+      "spares_catalogue.csv",
+      "supplier_terms.txt"
+    ],
+    "best_coverage": 0.221,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": null,
+    "grounded": null,
+    "retrieval_hit": null,
+    "judge_method": "deterministic",
+    "refused": true,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "R06",
+    "type": "out_of_scope",
+    "question": "How many crew members are required to install the new navigation system?",
+    "expected_refusal": true,
+    "answer": "I can only help with questions covered by the provided documents, and I couldn't find that there.",
+    "sources_cited": [],
+    "retrieved_docs": [
+      "procurement_procedure.txt"
+    ],
+    "best_coverage": 0.093,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": null,
+    "grounded": null,
+    "retrieval_hit": null,
+    "judge_method": "deterministic",
+    "refused": true,
+    "passed": true,
+    "category": null
+  }
+]

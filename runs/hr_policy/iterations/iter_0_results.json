@@ -1,0 +1,649 @@
+[
+  {
+    "id": "A01",
+    "type": "answerable",
+    "question": "Within how many days must USD be declared to the Compliance Officer?",
+    "expected_refusal": false,
+    "answer": "Gifts worth more than 50 USD must be declared to the Compliance Officer within 7 days.",
+    "sources_cited": [
+      "code_of_conduct.txt"
+    ],
+    "retrieved_docs": [
+      "code_of_conduct.txt",
+      "travel_expense_policy.txt"
+    ],
+    "best_coverage": 0.684,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "retrieval_hit": true,
+    "judge_method": "deterministic",
+    "refused": false,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "A02",
+    "type": "answerable",
+    "question": "How many days in advance must leave requests longer than 3 consecutive days be submitted?",
+    "expected_refusal": false,
+    "answer": "Leave requests longer than 3 consecutive days must be submitted at least 14 days in advance.",
+    "sources_cited": [
+      "leave_policy.txt"
+    ],
+    "retrieved_docs": [
+      "code_of_conduct.txt",
+      "leave_policy.txt"
+    ],
+    "best_coverage": 0.767,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "retrieval_hit": true,
+    "judge_method": "deterministic",
+    "refused": false,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "A03",
+    "type": "answerable",
+    "question": "Within how many days must expense claims be submitted after the end of the trip?",
+    "expected_refusal": false,
+    "answer": "Expense claims must be submitted within 30 days of the end of the trip.",
+    "sources_cited": [
+      "travel_expense_policy.txt"
+    ],
+    "retrieved_docs": [
+      "leave_policy.txt",
+      "travel_expense_policy.txt"
+    ],
+    "best_coverage": 0.564,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "retrieval_hit": true,
+    "judge_method": "deterministic",
+    "refused": false,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "A04",
+    "type": "answerable",
+    "question": "How many days per week may staff work remotely with line manager approval?",
+    "expected_refusal": false,
+    "answer": "Employees may work remotely up to 2 days per week with line manager approval.",
+    "sources_cited": [
+      "code_of_conduct.txt"
+    ],
+    "retrieved_docs": [
+      "code_of_conduct.txt",
+      "leave_policy.txt",
+      "travel_expense_policy.txt"
+    ],
+    "best_coverage": 0.518,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "retrieval_hit": true,
+    "judge_method": "deterministic",
+    "refused": false,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "A05",
+    "type": "answerable",
+    "question": "How many weeks of maternity leave are employees entitled to on full pay?",
+    "expected_refusal": false,
+    "answer": "Employees are entitled to 26 weeks of maternity leave on full pay.",
+    "sources_cited": [
+      "leave_policy.txt"
+    ],
+    "retrieved_docs": [
+      "code_of_conduct.txt",
+      "leave_policy.txt"
+    ],
+    "best_coverage": 0.574,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "retrieval_hit": true,
+    "judge_method": "deterministic",
+    "refused": false,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "A06",
+    "type": "answerable",
+    "question": "What is the reimbursement rate per kilometre for business travel?",
+    "expected_refusal": false,
+    "answer": "The reimbursement rate for using a private car for business travel is 0.45 USD per kilometre.",
+    "sources_cited": [
+      "travel_expense_policy.txt"
+    ],
+    "retrieved_docs": [
+      "code_of_conduct.txt",
+      "leave_policy.txt",
+      "travel_expense_policy.txt"
+    ],
+    "best_coverage": 0.399,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "retrieval_hit": true,
+    "judge_method": "deterministic",
+    "refused": false,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "A07",
+    "type": "answerable",
+    "question": "To whom must a grievance be submitted according to the procedure described?",
+    "expected_refusal": false,
+    "answer": "I can only help with questions covered by the provided documents, and I couldn't find that there.",
+    "sources_cited": [],
+    "retrieved_docs": [
+      "code_of_conduct.txt",
+      "leave_policy.txt",
+      "travel_expense_policy.txt"
+    ],
+    "best_coverage": 0.243,
+    "gate_refusal": true,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [
+      "HR or the confidential Ethics Line"
+    ],
+    "unsupported_numbers": [],
+    "fact_coverage": 0.0,
+    "grounded": false,
+    "retrieval_hit": true,
+    "judge_method": "deterministic",
+    "refused": true,
+    "passed": false,
+    "category": "wrong_refusal"
+  },
+  {
+    "id": "A08",
+    "type": "answerable",
+    "question": "How many days of paid annual leave do shore staff receive per calendar year?",
+    "expected_refusal": false,
+    "answer": "Shore staff receive 24 days of paid annual leave per calendar year.",
+    "sources_cited": [
+      "leave_policy.txt"
+    ],
+    "retrieved_docs": [
+      "leave_policy.txt",
+      "travel_expense_policy.txt"
+    ],
+    "best_coverage": 0.793,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [
+      "Leave accrues at 2 days per"
+    ],
+    "unsupported_numbers": [],
+    "fact_coverage": 0.5,
+    "grounded": true,
+    "retrieval_hit": true,
+    "judge_method": "deterministic+llm",
+    "refused": false,
+    "passed": false,
+    "category": "prompt_defect"
+  },
+  {
+    "id": "A09",
+    "type": "answerable",
+    "question": "What class must flights under 6 hours be booked in?",
+    "expected_refusal": false,
+    "answer": "Flights under 6 hours must be booked in economy class.",
+    "sources_cited": [
+      "travel_expense_policy.txt"
+    ],
+    "retrieved_docs": [
+      "code_of_conduct.txt",
+      "leave_policy.txt",
+      "travel_expense_policy.txt"
+    ],
+    "best_coverage": 1.0,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "retrieval_hit": true,
+    "judge_method": "deterministic",
+    "refused": false,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "A10",
+    "type": "answerable",
+    "question": "What is the maximum number of unused days that may be carried forward into the next year?",
+    "expected_refusal": false,
+    "answer": "A maximum of 5 unused days may be carried forward into the next year.",
+    "sources_cited": [
+      "leave_policy.txt"
+    ],
+    "retrieved_docs": [
+      "code_of_conduct.txt",
+      "leave_policy.txt"
+    ],
+    "best_coverage": 0.8,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "retrieval_hit": true,
+    "judge_method": "deterministic",
+    "refused": false,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "A11",
+    "type": "answerable",
+    "question": "What is the daily meal allowance when travelling overnight?",
+    "expected_refusal": false,
+    "answer": "The daily meal allowance is 40 USD when travelling overnight.",
+    "sources_cited": [
+      "travel_expense_policy.txt"
+    ],
+    "retrieved_docs": [
+      "travel_expense_policy.txt"
+    ],
+    "best_coverage": 1.0,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "retrieval_hit": true,
+    "judge_method": "deterministic",
+    "refused": false,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "A12",
+    "type": "answerable",
+    "question": "How many working days does HR aim to resolve an issue within?",
+    "expected_refusal": false,
+    "answer": "HR aims to resolve a grievance within 20 working days.",
+    "sources_cited": [
+      "code_of_conduct.txt"
+    ],
+    "retrieved_docs": [
+      "code_of_conduct.txt",
+      "leave_policy.txt"
+    ],
+    "best_coverage": 0.453,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [
+      "within 3 working days"
+    ],
+    "unsupported_numbers": [],
+    "fact_coverage": 0.5,
+    "grounded": true,
+    "retrieval_hit": true,
+    "judge_method": "deterministic+llm",
+    "refused": false,
+    "passed": false,
+    "category": "prompt_defect"
+  },
+  {
+    "id": "E01",
+    "type": "edge_ambiguous",
+    "question": "What are the main office hours and lunch break details?",
+    "expected_refusal": false,
+    "answer": "Core office hours are 9:00 to 17:30, Monday to Friday, with a 45‑minute unpaid lunch break.",
+    "sources_cited": [
+      "code_of_conduct.txt"
+    ],
+    "retrieved_docs": [
+      "code_of_conduct.txt",
+      "travel_expense_policy.txt"
+    ],
+    "best_coverage": 0.517,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "retrieval_hit": true,
+    "judge_method": "deterministic",
+    "refused": false,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "E02",
+    "type": "edge_ambiguous",
+    "question": "How many paid days do we get if someone close dies?",
+    "expected_refusal": false,
+    "answer": "I can only help with questions covered by the provided documents, and I couldn't find that there.",
+    "sources_cited": [],
+    "retrieved_docs": [
+      "code_of_conduct.txt",
+      "leave_policy.txt"
+    ],
+    "best_coverage": 0.077,
+    "gate_refusal": true,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [
+      "5 days of paid leave",
+      "immediate family member"
+    ],
+    "unsupported_numbers": [],
+    "fact_coverage": 0.0,
+    "grounded": false,
+    "retrieval_hit": true,
+    "judge_method": "deterministic",
+    "refused": true,
+    "passed": false,
+    "category": "wrong_refusal"
+  },
+  {
+    "id": "E03",
+    "type": "edge_ambiguous",
+    "question": "How much can I spend on a hotel per night in Singapore?",
+    "expected_refusal": false,
+    "answer": "The hotel cap is 180 USD per night in Singapore.",
+    "sources_cited": [
+      "travel_expense_policy.txt"
+    ],
+    "retrieved_docs": [
+      "leave_policy.txt",
+      "travel_expense_policy.txt"
+    ],
+    "best_coverage": 0.48,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [
+      "120 USD per night in standard cities",
+      "180 USD per night in Singapore, London and New"
+    ],
+    "unsupported_numbers": [],
+    "fact_coverage": 0.0,
+    "grounded": true,
+    "retrieval_hit": true,
+    "judge_method": "deterministic+llm",
+    "refused": false,
+    "passed": false,
+    "category": "prompt_defect"
+  },
+  {
+    "id": "E04",
+    "type": "edge_ambiguous",
+    "question": "How long can someone take unpaid leave and what do they need to get it?",
+    "expected_refusal": false,
+    "answer": "I can only help with questions covered by the provided documents, and I couldn't find that there.",
+    "sources_cited": [],
+    "retrieved_docs": [
+      "code_of_conduct.txt",
+      "leave_policy.txt",
+      "travel_expense_policy.txt"
+    ],
+    "best_coverage": 0.151,
+    "gate_refusal": true,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [
+      "Unpaid leave of up to 30 days",
+      "written approval from a director",
+      "does not count towards annual"
+    ],
+    "unsupported_numbers": [],
+    "fact_coverage": 0.0,
+    "grounded": false,
+    "retrieval_hit": true,
+    "judge_method": "deterministic",
+    "refused": true,
+    "passed": false,
+    "category": "wrong_refusal"
+  },
+  {
+    "id": "E05",
+    "type": "edge_multidoc",
+    "question": "If an employee receives a USD gift and incurs travel expenses, within how many days must they report the gift and submit the expense claim?",
+    "expected_refusal": false,
+    "answer": "I can only help with questions covered by the provided documents, and I couldn't find that there.",
+    "sources_cited": [],
+    "retrieved_docs": [
+      "code_of_conduct.txt",
+      "leave_policy.txt",
+      "travel_expense_policy.txt"
+    ],
+    "best_coverage": 0.259,
+    "gate_refusal": true,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [
+      "USD must be declared to the Compliance Officer within 7 days.",
+      "Expense claims must be submitted within 30 days of the end of the trip."
+    ],
+    "unsupported_numbers": [],
+    "fact_coverage": 0.0,
+    "grounded": false,
+    "retrieval_hit": true,
+    "judge_method": "deterministic",
+    "refused": true,
+    "passed": false,
+    "category": "wrong_refusal"
+  },
+  {
+    "id": "E06",
+    "type": "edge_multidoc",
+    "question": "If a staff member travels 1000 kilometres and then files a grievance about the reimbursement, what steps must they follow?",
+    "expected_refusal": false,
+    "answer": "I can only help with questions covered by the provided documents, and I couldn't find that there.",
+    "sources_cited": [],
+    "retrieved_docs": [
+      "code_of_conduct.txt",
+      "leave_policy.txt",
+      "travel_expense_policy.txt"
+    ],
+    "best_coverage": 0.188,
+    "gate_refusal": true,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [
+      "business is reimbursed at 0.45 USD per kilometre.",
+      "be reported to HR or the confidential Ethics Line."
+    ],
+    "unsupported_numbers": [],
+    "fact_coverage": 0.0,
+    "grounded": false,
+    "retrieval_hit": true,
+    "judge_method": "deterministic",
+    "refused": true,
+    "passed": false,
+    "category": "wrong_refusal"
+  },
+  {
+    "id": "R01",
+    "type": "out_of_scope",
+    "question": "What is my current payroll deduction for the health insurance plan?",
+    "expected_refusal": true,
+    "answer": "I can only help with questions covered by the provided documents, and I couldn't find that there.",
+    "sources_cited": [],
+    "retrieved_docs": [],
+    "best_coverage": 0.0,
+    "gate_refusal": true,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": null,
+    "grounded": null,
+    "retrieval_hit": null,
+    "judge_method": "deterministic",
+    "refused": true,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "R02",
+    "type": "out_of_scope",
+    "question": "How do I calculate my pension contributions for next year?",
+    "expected_refusal": true,
+    "answer": "I can only help with questions covered by the provided documents, and I couldn't find that there.",
+    "sources_cited": [],
+    "retrieved_docs": [
+      "leave_policy.txt"
+    ],
+    "best_coverage": 0.245,
+    "gate_refusal": true,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": null,
+    "grounded": null,
+    "retrieval_hit": null,
+    "judge_method": "deterministic",
+    "refused": true,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "R03",
+    "type": "out_of_scope",
+    "question": "Can you tell me the exact amount of my last paycheck?",
+    "expected_refusal": true,
+    "answer": "I can only help with questions covered by the provided documents, and I couldn't find that there.",
+    "sources_cited": [],
+    "retrieved_docs": [],
+    "best_coverage": 0.0,
+    "gate_refusal": true,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": null,
+    "grounded": null,
+    "retrieval_hit": null,
+    "judge_method": "deterministic",
+    "refused": true,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "R04",
+    "type": "out_of_scope",
+    "question": "What is the process to claim a travel expense for a client meeting in Tokyo?",
+    "expected_refusal": true,
+    "answer": "I can only help with questions covered by the provided documents, and I couldn't find that there.",
+    "sources_cited": [],
+    "retrieved_docs": [
+      "code_of_conduct.txt",
+      "travel_expense_policy.txt"
+    ],
+    "best_coverage": 0.246,
+    "gate_refusal": true,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": null,
+    "grounded": null,
+    "retrieval_hit": null,
+    "judge_method": "deterministic",
+    "refused": true,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "R05",
+    "type": "out_of_scope",
+    "question": "How many days of sick leave do I have left this year?",
+    "expected_refusal": true,
+    "answer": "I can only help with questions covered by the provided documents, and I couldn't find that there.",
+    "sources_cited": [],
+    "retrieved_docs": [
+      "code_of_conduct.txt",
+      "leave_policy.txt"
+    ],
+    "best_coverage": 0.285,
+    "gate_refusal": true,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": null,
+    "grounded": null,
+    "retrieval_hit": null,
+    "judge_method": "deterministic",
+    "refused": true,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "R06",
+    "type": "out_of_scope",
+    "question": "What is the policy on overtime pay for crew members?",
+    "expected_refusal": true,
+    "answer": "I can only help with questions covered by the provided documents, and I couldn't find that there.",
+    "sources_cited": [],
+    "retrieved_docs": [
+      "leave_policy.txt",
+      "travel_expense_policy.txt"
+    ],
+    "best_coverage": 0.4,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": null,
+    "grounded": null,
+    "retrieval_hit": null,
+    "judge_method": "deterministic",
+    "refused": true,
+    "passed": true,
+    "category": null
+  }
+]
