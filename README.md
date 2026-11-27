@@ -1,7 +1,19 @@
 # ForgeAI - the agent that builds agents
 
 Brief + document folder in -> tested agent definition + honest quality report out.
+## 🚀 ForgeAI — Live Demo
 
+**An AI Agent That Builds AI Agents**
+
+🌐 **Live Application:** [Launch ForgeAI](https://forgeai-wt2epixwbbay8mw4gdwdhu.streamlit.app/)
+
+🎥 **Video Demonstration:** [Watch ForgeAI on YouTube](https://youtu.be/u6Vj6gfFEIk)
+
+📂 **Source Code:** [GitHub Repository](https://github.com/AryanGupta-del/forgeai)
+
+### Project Demo
+
+Explore ForgeAI through the live application or watch the complete video walkthrough to see how it builds, tests, and evaluates AI agents.
 ## Quick start (step by step)
 1. `cp .env.example .env` and paste your free Groq key (https://console.groq.com). Python 3.9+, no installs needed
    (`pip install pypdf` only if your documents are PDFs).
