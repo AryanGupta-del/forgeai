@@ -1,50 +1,37 @@
 {
-  "scope": "Assist ship superintendents with spare parts lookup, cost calculation, delivery estimation, and procurement rule explanation",
-  "audience": "Ship superintendents",
-  "tone": "Formal and concise",
+  "scope": "An assistant for ship superintendents to look up spare parts, calculate order costs including discounts and quantities, estimate delivery dates, and explain procurement approval rules and supplier terms.",
+  "audience": "Ship superintendents and technical fleet management personnel.",
+  "tone": "Professional, concise, and operational.",
   "must_answer_topics": [
-    "Lookup spare parts in catalogue",
-    "Calculate order cost with discounts",
-    "Explain procurement approval limits",
-    "Explain competitive quote requirement",
-    "Explain emergency purchase rules",
-    "Explain supplier payment terms",
-    "Explain volume discount thresholds",
-    "Explain expedited delivery terms"
+    "Look up spare parts in the catalogue for prices, stock levels, and lead times",
+    "Calculate order costs including quantity adjustments and volume discounts",
+    "Estimate delivery dates from the current date including shipping options",
+    "Explain procurement approval rules and authorization limits",
+    "Explain supplier terms, payment conditions, and warranty details"
   ],
   "must_refuse_topics": [
-    "Crew matters",
-    "Legal disputes",
-    "Provide unit price, stock quantity, lead time (not covered by the provided documents)",
-    "Estimate delivery date from today (not covered by the provided documents)"
+    "Crew matters, personnel management, and payroll",
+    "Legal disputes, claims, and contractual liabilities",
+    "Medical advice or emergency healthcare for crew",
+    "Financial advice or corporate investment strategies"
   ],
   "assumptions": [
-    "Tone is formal and concise",
-    "Order cost calculations are shown step‑by‑step",
-    "Delivery dates are expressed in ISO 8601 date format (YYYY-MM-DD) using UTC",
-    "No additional procurement rules beyond those in the documents are enforced",
-    "Supplier contact details are not included in responses"
+    "The assistant will use a plain text summary format for order calculations and delivery estimates.",
+    "Current date for delivery estimates is based on the system date at the time of query.",
+    "Unanswered clarifications default to standard professional maritime operational practices."
   ],
   "brief": "I need an assistant for ship superintendents that looks up spare parts in our catalogue (prices, stock, lead times), works out order costs including discounts and quantities, estimates delivery dates from today's date, and explains our procurement approval rules and supplier terms. Refuse anything about crew matters or legal disputes.",
   "clarifications": [
     {
-      "question": "What is the preferred tone of the assistant’s responses (e.g., formal, concise, friendly)?",
+      "question": "What tone should the assistant use when communicating with ship superintendents?",
       "answer": "(unattended run - no answer available; choose the most reasonable default and list it under assumptions)"
     },
     {
-      "question": "Should the assistant provide calculations for order costs and discounts in a step‑by‑step format or just the final amount?",
+      "question": "Should the assistant output order calculations and delivery estimates in a specific format (e.g., itemized table, plain text summary)?",
       "answer": "(unattended run - no answer available; choose the most reasonable default and list it under assumptions)"
     },
     {
-      "question": "Is there a specific date format or time zone that must be used when estimating delivery dates?",
-      "answer": "(unattended run - no answer available; choose the most reasonable default and list it under assumptions)"
-    },
-    {
-      "question": "Are there any additional procurement rules or thresholds beyond those listed in the provided documents that the assistant must enforce?",
-      "answer": "(unattended run - no answer available; choose the most reasonable default and list it under assumptions)"
-    },
-    {
-      "question": "Should the assistant include supplier contact details or links when referencing supplier terms?",
+      "question": "Are there any specific topics outside of crew matters and legal disputes that the assistant should explicitly refuse?",
       "answer": "(unattended run - no answer available; choose the most reasonable default and list it under assumptions)"
     }
   ],
@@ -55,124 +42,65 @@
   ],
   "groundability": [
     {
-      "topic": "Lookup spare parts in catalogue",
+      "topic": "Look up spare parts in the catalogue for prices, stock levels, and lead times",
       "verdict": "supported",
-      "supported_by": "tool:csv_lookup",
-      "lexical_coverage": 0.114,
+      "supported_by": "documents",
+      "lexical_coverage": 0.385,
       "evidence": [
-        "spares_catalogue.csv#10",
-        "spares_catalogue.csv#5",
-        "spares_catalogue.csv#0"
+        "spares_catalogue.csv#11",
+        "procurement_procedure.txt#0",
+        "spares_catalogue.csv#10"
       ],
       "missing": ""
     },
     {
-      "topic": "Provide unit price, stock quantity, lead time",
-      "verdict": "unsupported",
-      "supported_by": "documents",
-      "lexical_coverage": 0.135,
-      "evidence": [
-        "spares_catalogue.csv#8",
-        "spares_catalogue.csv#9",
-        "spares_catalogue.csv#10"
-      ],
-      "missing": "(overridden: only 0.13 lexical coverage in documents) "
-    },
-    {
-      "topic": "Calculate order cost with discounts",
+      "topic": "Calculate order costs including quantity adjustments and volume discounts",
       "verdict": "supported",
       "supported_by": "tool:calculator",
-      "lexical_coverage": 0.257,
+      "lexical_coverage": 0.216,
       "evidence": [
         "supplier_terms.txt#0",
         "procurement_procedure.txt#1",
         "procurement_procedure.txt#0"
       ],
-      "missing": "none"
+      "missing": "(overridden: only 0.22 lexical coverage in documents) "
     },
     {
-      "topic": "Estimate delivery date from today",
-      "verdict": "unsupported",
-      "supported_by": "none",
-      "lexical_coverage": 0.406,
+      "topic": "Estimate delivery dates from the current date including shipping options",
+      "verdict": "supported",
+      "supported_by": "tool:current_date",
+      "lexical_coverage": 0.339,
       "evidence": [
         "supplier_terms.txt#0"
       ],
-      "missing": "No lead time or delivery schedule information is provided in the excerpts."
+      "missing": "None"
     },
     {
-      "topic": "Explain procurement approval limits",
+      "topic": "Explain procurement approval rules and authorization limits",
       "verdict": "supported",
       "supported_by": "documents",
-      "lexical_coverage": 0.655,
+      "lexical_coverage": 0.388,
       "evidence": [
         "procurement_procedure.txt#0",
         "procurement_procedure.txt#1"
       ],
-      "missing": ""
+      "missing": "None"
     },
     {
-      "topic": "Explain competitive quote requirement",
+      "topic": "Explain supplier terms, payment conditions, and warranty details",
       "verdict": "supported",
       "supported_by": "documents",
-      "lexical_coverage": 0.406,
-      "evidence": [
-        "procurement_procedure.txt#0"
-      ],
-      "missing": "none"
-    },
-    {
-      "topic": "Explain emergency purchase rules",
-      "verdict": "supported",
-      "supported_by": "documents",
-      "lexical_coverage": 0.379,
-      "evidence": [
-        "procurement_procedure.txt#0",
-        "procurement_procedure.txt#1"
-      ],
-      "missing": ""
-    },
-    {
-      "topic": "Explain supplier payment terms",
-      "verdict": "supported",
-      "supported_by": "documents",
-      "lexical_coverage": 0.579,
+      "lexical_coverage": 0.578,
       "evidence": [
         "supplier_terms.txt#0",
         "procurement_procedure.txt#0",
         "procurement_procedure.txt#1"
       ],
       "missing": ""
-    },
-    {
-      "topic": "Explain volume discount thresholds",
-      "verdict": "supported",
-      "supported_by": "documents",
-      "lexical_coverage": 0.406,
-      "evidence": [
-        "supplier_terms.txt#0"
-      ],
-      "missing": ""
-    },
-    {
-      "topic": "Explain expedited delivery terms",
-      "verdict": "supported",
-      "supported_by": "documents",
-      "lexical_coverage": 0.672,
-      "evidence": [
-        "supplier_terms.txt#0"
-      ],
-      "missing": ""
     }
   ],
-  "ungrounded_topics": [
-    "Provide unit price, stock quantity, lead time",
-    "Estimate delivery date from today"
-  ],
+  "ungrounded_topics": [],
   "partially_grounded_topics": [],
-  "warnings": [
-    "GROUNDABILITY: the documents cannot support 'Provide unit price, stock quantity, lead time'. (overridden: only 0.13 lexical coverage in documents)  The agent will refuse this topic instead of guessing.",
-    "GROUNDABILITY: the documents cannot support 'Estimate delivery date from today'. No lead time or delivery schedule information is provided in the excerpts. The agent will refuse this topic instead of guessing."
-  ],
+  "warnings": [],
   "status": "ok"
 }

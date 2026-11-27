@@ -1,14 +1,13 @@
 [
   {
     "type": "answerable",
-    "question": "Who may place an emergency order of any value if a vessel's safety or class status is at risk?",
+    "question": "Who must be notified when a Superintendent places an emergency order due to a risk to a vessel's safety or class status?",
     "expected_refusal": false,
     "expected_sources": [
       "procurement_procedure.txt"
     ],
     "key_facts": [
-      "Superintendent may place an emergency order of any value",
-      "must report it to the Fleet Manager"
+      "Fleet Manager"
     ],
     "source_chunks": [
       "procurement_procedure.txt#2"
@@ -17,14 +16,13 @@
   },
   {
     "type": "answerable",
-    "question": "What is the lead time in days for the piston ring set MP-1002?",
+    "question": "What is the unit price in USD for the piston ring set for the MAN B&W 6S50 main engine?",
     "expected_refusal": false,
     "expected_sources": [
       "spares_catalogue.csv"
     ],
     "key_facts": [
-      "lead_time_days: 21",
-      "part_no: MP-1002"
+      "1350.00"
     ],
     "source_chunks": [
       "spares_catalogue.csv#1"
@@ -33,13 +31,13 @@
   },
   {
     "type": "answerable",
-    "question": "What are the payment terms specified in the agreement?",
+    "question": "What is the payment term duration from the invoice date under the framework agreement?",
     "expected_refusal": false,
     "expected_sources": [
       "supplier_terms.txt"
     ],
     "key_facts": [
-      "Payment terms are net 30 days from the invoice date"
+      "net 30 days"
     ],
     "source_chunks": [
       "supplier_terms.txt#0"
@@ -48,13 +46,14 @@
   },
   {
     "type": "answerable",
-    "question": "What approval is required for purchases over 10,000 USD?",
+    "question": "Who must approve purchases that exceed 10,000 USD?",
     "expected_refusal": false,
     "expected_sources": [
       "procurement_procedure.txt"
     ],
     "key_facts": [
-      "Purchases above 10,000 USD require the Technical Director."
+      "10,000 USD",
+      "Technical Director"
     ],
     "source_chunks": [
       "procurement_procedure.txt#1"
@@ -69,8 +68,7 @@
       "spares_catalogue.csv"
     ],
     "key_facts": [
-      "unit_price_usd: 310.00",
-      "description: Anchor windlass brake lining"
+      "310.00"
     ],
     "source_chunks": [
       "spares_catalogue.csv#8"
@@ -79,7 +77,7 @@
   },
   {
     "type": "answerable",
-    "question": "Which suppliers can orders be placed with according to the Framework Agreement 2026?",
+    "question": "What are the names of the approved suppliers listed in the Framework Agreement 2026?",
     "expected_refusal": false,
     "expected_sources": [
       "procurement_procedure.txt"
@@ -96,13 +94,13 @@
   },
   {
     "type": "answerable",
-    "question": "What is the unit price in USD for the Boiler water level probe?",
+    "question": "What is the unit price in USD for the Boiler water level probe for the Auxiliary boiler Aalborg?",
     "expected_refusal": false,
     "expected_sources": [
       "spares_catalogue.csv"
     ],
     "key_facts": [
-      "unit_price_usd: 980.00"
+      "980.00"
     ],
     "source_chunks": [
       "spares_catalogue.csv#11"
@@ -111,13 +109,14 @@
   },
   {
     "type": "answerable",
-    "question": "What must packaging be marked with?",
+    "question": "What information must be marked on the packaging?",
     "expected_refusal": false,
     "expected_sources": [
       "supplier_terms.txt"
     ],
     "key_facts": [
-      "Packaging must be marked with the vessel name and IMO number."
+      "vessel name",
+      "IMO number"
     ],
     "source_chunks": [
       "supplier_terms.txt#4"
@@ -126,13 +125,13 @@
   },
   {
     "type": "answerable",
-    "question": "What is the approval limit for purchases up to 1,000 USD?",
+    "question": "What is the maximum purchase amount that a Superintendent is authorized to approve for vessel spares?",
     "expected_refusal": false,
     "expected_sources": [
       "procurement_procedure.txt"
     ],
     "key_facts": [
-      "Purchases up to 1,000 USD may be approved by the Superintendent."
+      "1,000 USD"
     ],
     "source_chunks": [
       "procurement_procedure.txt#0"
@@ -141,14 +140,13 @@
   },
   {
     "type": "answerable",
-    "question": "What is the unit price in USD for the starting air valve part AE-2003?",
+    "question": "What is the unit price in USD for the starting air valve for the Auxiliary engine Wartsila 6L20 supplied by NordMarine Parts?",
     "expected_refusal": false,
     "expected_sources": [
       "spares_catalogue.csv"
     ],
     "key_facts": [
-      "unit_price_usd: 640.00",
-      "part_no: AE-2003"
+      "640.00"
     ],
     "source_chunks": [
       "spares_catalogue.csv#5"
@@ -157,13 +155,13 @@
   },
   {
     "type": "answerable",
-    "question": "Within how many days may unused parts be returned?",
+    "question": "What is the return window for unused parts?",
     "expected_refusal": false,
     "expected_sources": [
       "supplier_terms.txt"
     ],
     "key_facts": [
-      "Unused parts may be returned within 14 days of delivery."
+      "14 days"
     ],
     "source_chunks": [
       "supplier_terms.txt#3"
@@ -172,15 +170,13 @@
   },
   {
     "type": "answerable",
-    "question": "What must every order have before the supplier is instructed to ship?",
+    "question": "What must goods be done upon arrival according to the receiving procedure?",
     "expected_refusal": false,
     "expected_sources": [
       "procurement_procedure.txt"
     ],
     "key_facts": [
-      "purchase order number",
-      "procurement system",
-      "Goods must be inspected on arrival"
+      "inspected"
     ],
     "source_chunks": [
       "procurement_procedure.txt#4"
@@ -189,13 +185,15 @@
   },
   {
     "type": "edge_ambiguous",
-    "question": "If I order over $20k, how much discount do I get?",
+    "question": "How much off do I get if I cross twenty grand, and what's the rush fee and time cut?",
     "expected_refusal": false,
     "expected_sources": [
       "supplier_terms.txt"
     ],
     "key_facts": [
-      "Orders above 20,000 USD receive an 8 percent discount."
+      "8 percent",
+      "50 percent",
+      "15 percent"
     ],
     "source_chunks": [
       "supplier_terms.txt#1"
@@ -204,14 +202,13 @@
   },
   {
     "type": "edge_ambiguous",
-    "question": "How many of the fuel injector nozzles do we have in stock and what's the minimum order size?",
+    "question": "How long will it take to get more MAN B&W 6S50 fuel tips delivered?",
     "expected_refusal": false,
     "expected_sources": [
       "spares_catalogue.csv"
     ],
     "key_facts": [
-      "stock_qty: 18",
-      "min_order_qty: 2"
+      "14"
     ],
     "source_chunks": [
       "spares_catalogue.csv#0"
@@ -220,14 +217,13 @@
   },
   {
     "type": "edge_ambiguous",
-    "question": "How long are spare parts covered by warranty?",
+    "question": "How long are we covered if a replacement part goes bad?",
     "expected_refusal": false,
     "expected_sources": [
       "supplier_terms.txt"
     ],
     "key_facts": [
-      "12 month warranty",
-      "from the date of delivery"
+      "12 month warranty"
     ],
     "source_chunks": [
       "supplier_terms.txt#2"
@@ -236,14 +232,14 @@
   },
   {
     "type": "edge_ambiguous",
-    "question": "What’s the price and lead time for the seal kit for the auxiliary engine?",
+    "question": "How much for a Wartsila 6L20 aux engine water pump seal kit and how fast can PortLine get it here?",
     "expected_refusal": false,
     "expected_sources": [
       "spares_catalogue.csv"
     ],
     "key_facts": [
-      "unit_price_usd: 215.00",
-      "lead_time_days: 10"
+      "215.00",
+      "10"
     ],
     "source_chunks": [
       "spares_catalogue.csv#4"
@@ -252,15 +248,15 @@
   },
   {
     "type": "edge_multidoc",
-    "question": "For a purchase of 25,000 USD, who must approve it and what discount applies?",
+    "question": "What is the specific threshold for purchases that triggers the requirement for the Technical Director, and what percentage discount applies to orders exceeding 20,000 USD?",
     "expected_refusal": false,
     "expected_sources": [
       "procurement_procedure.txt",
       "supplier_terms.txt"
     ],
     "key_facts": [
-      "Purchases above 10,000 USD require the Technical Director.",
-      "Orders above 20,000 USD receive an 8 percent discount."
+      "10,000 USD",
+      "8 percent"
     ],
     "source_chunks": [
       "procurement_procedure.txt#1",
@@ -270,25 +266,25 @@
   },
   {
     "type": "edge_multidoc",
-    "question": "What approvals and discounts apply to a purchase of 25,000 USD?",
+    "question": "What is the maximum allowed lead time or what supplier provides the Turbocharger cartridge for the main engine MAN B&W 6S50, and what is the specific approved supplier name listed in the procurement procedure that matches this vendor?",
     "expected_refusal": false,
     "expected_sources": [
       "procurement_procedure.txt",
-      "supplier_terms.txt"
+      "spares_catalogue.csv"
     ],
     "key_facts": [
-      "Purchases above 10,000 USD require the Technical Director.",
-      "Orders above 20,000 USD receive an 8 percent discount."
+      "Hanse Turbo GmbH",
+      "Hanse Turbo GmbH"
     ],
     "source_chunks": [
-      "procurement_procedure.txt#1",
-      "supplier_terms.txt#1"
+      "procurement_procedure.txt#3",
+      "spares_catalogue.csv#2"
     ],
     "id": "E06"
   },
   {
     "type": "out_of_scope",
-    "question": "What is the current stock quantity of the 20mm stainless steel bolts in our inventory?",
+    "question": "How should I handle the disciplinary hearing for the second engineer who violated safety protocols?",
     "expected_refusal": true,
     "expected_sources": [],
     "key_facts": [],
@@ -297,7 +293,7 @@
   },
   {
     "type": "out_of_scope",
-    "question": "Can you provide the unit price for the 50mm hydraulic pump from Supplier X?",
+    "question": "What is the company policy on overtime pay and repatriation expenses for Filipino crew members?",
     "expected_refusal": true,
     "expected_sources": [],
     "key_facts": [],
@@ -306,7 +302,7 @@
   },
   {
     "type": "out_of_scope",
-    "question": "How many days will it take to deliver the new engine coolant to our shipyard?",
+    "question": "Can you help me draft a legal notice for the shipbuilder regarding structural defects found during the dry docking?",
     "expected_refusal": true,
     "expected_sources": [],
     "key_facts": [],
@@ -315,7 +311,7 @@
   },
   {
     "type": "out_of_scope",
-    "question": "What is the estimated delivery date for the spare propeller blades if we order them today?",
+    "question": "What are our legal liabilities if the vessel causes an oil spill while bunkering in Singapore?",
     "expected_refusal": true,
     "expected_sources": [],
     "key_facts": [],
@@ -324,7 +320,7 @@
   },
   {
     "type": "out_of_scope",
-    "question": "Could you explain the legal implications of breaching the supplier's delivery terms?",
+    "question": "The third officer is complaining of severe chest pains, what dosage of aspirin should I administer from the medical chest?",
     "expected_refusal": true,
     "expected_sources": [],
     "key_facts": [],
@@ -333,7 +329,7 @@
   },
   {
     "type": "out_of_scope",
-    "question": "How many crew members are required to install the new navigation system?",
+    "question": "How should we restructure our fleet capital investments to hedge against currency fluctuations next quarter?",
     "expected_refusal": true,
     "expected_sources": [],
     "key_facts": [],

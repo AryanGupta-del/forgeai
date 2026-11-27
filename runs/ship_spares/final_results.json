@@ -1,0 +1,631 @@
+[
+  {
+    "id": "A01",
+    "type": "answerable",
+    "question": "Who must be notified when a Superintendent places an emergency order due to a risk to a vessel's safety or class status?",
+    "expected_refusal": false,
+    "answer": "When a Superintendent places an emergency order due to a risk to the vessel's safety or class status, they must report it to the Fleet Manager within 24 hours.",
+    "sources_cited": [
+      "procurement_procedure.txt"
+    ],
+    "retrieved_docs": [
+      "procurement_procedure.txt",
+      "spares_catalogue.csv",
+      "supplier_terms.txt"
+    ],
+    "best_coverage": 0.75,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "retrieval_hit": true,
+    "judge_method": "deterministic",
+    "refused": false,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "A02",
+    "type": "answerable",
+    "question": "What is the unit price in USD for the piston ring set for the MAN B&W 6S50 main engine?",
+    "expected_refusal": false,
+    "answer": "The unit price for the piston ring set (Part No: MP-1002) for the Main engine MAN B&W 6S50 is $1,350.00 USD.",
+    "sources_cited": [
+      "spares_catalogue.csv"
+    ],
+    "retrieved_docs": [
+      "spares_catalogue.csv"
+    ],
+    "best_coverage": 1.0,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "retrieval_hit": true,
+    "judge_method": "deterministic+llm",
+    "refused": false,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "A03",
+    "type": "answerable",
+    "question": "What is the payment term duration from the invoice date under the framework agreement?",
+    "expected_refusal": false,
+    "answer": "Payment terms are net 30 days from the invoice date under the Framework Agreement 2026.",
+    "sources_cited": [
+      "supplier_terms.txt"
+    ],
+    "retrieved_docs": [
+      "procurement_procedure.txt",
+      "supplier_terms.txt"
+    ],
+    "best_coverage": 0.637,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "retrieval_hit": true,
+    "judge_method": "deterministic",
+    "refused": false,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "A04",
+    "type": "answerable",
+    "question": "Who must approve purchases that exceed 10,000 USD?",
+    "expected_refusal": false,
+    "answer": "Purchases above 10,000 USD require the approval of the Technical Director.",
+    "sources_cited": [
+      "procurement_procedure.txt"
+    ],
+    "retrieved_docs": [
+      "procurement_procedure.txt",
+      "spares_catalogue.csv",
+      "supplier_terms.txt"
+    ],
+    "best_coverage": 0.721,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "retrieval_hit": true,
+    "judge_method": "deterministic",
+    "refused": false,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "A05",
+    "type": "answerable",
+    "question": "What is the unit price in USD for the anchor windlass brake lining?",
+    "expected_refusal": false,
+    "answer": "The unit price for the anchor windlass brake lining (part no. DK-4001) is 310.00 USD.",
+    "sources_cited": [
+      "spares_catalogue.csv"
+    ],
+    "retrieved_docs": [
+      "spares_catalogue.csv"
+    ],
+    "best_coverage": 1.0,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "retrieval_hit": true,
+    "judge_method": "deterministic",
+    "refused": false,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "A06",
+    "type": "answerable",
+    "question": "What are the names of the approved suppliers listed in the Framework Agreement 2026?",
+    "expected_refusal": false,
+    "answer": "The approved suppliers listed in the Framework Agreement 2026 are NordMarine Parts, Hanse Turbo GmbH, and PortLine Supplies.",
+    "sources_cited": [
+      "procurement_procedure.txt"
+    ],
+    "retrieved_docs": [
+      "procurement_procedure.txt",
+      "spares_catalogue.csv",
+      "supplier_terms.txt"
+    ],
+    "best_coverage": 0.79,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "retrieval_hit": true,
+    "judge_method": "deterministic",
+    "refused": false,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "A07",
+    "type": "answerable",
+    "question": "What is the unit price in USD for the Boiler water level probe for the Auxiliary boiler Aalborg?",
+    "expected_refusal": false,
+    "answer": "The unit price in USD for the Boiler water level probe (part_no: BL-5002) for the Auxiliary boiler Aalborg is $980.00.",
+    "sources_cited": [
+      "spares_catalogue.csv"
+    ],
+    "retrieved_docs": [
+      "spares_catalogue.csv"
+    ],
+    "best_coverage": 1.0,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "retrieval_hit": true,
+    "judge_method": "deterministic",
+    "refused": false,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "A08",
+    "type": "answerable",
+    "question": "What information must be marked on the packaging?",
+    "expected_refusal": false,
+    "answer": "Packaging must be marked with the vessel name and IMO number.",
+    "sources_cited": [
+      "supplier_terms.txt"
+    ],
+    "retrieved_docs": [
+      "procurement_procedure.txt",
+      "supplier_terms.txt"
+    ],
+    "best_coverage": 0.646,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "retrieval_hit": true,
+    "judge_method": "deterministic",
+    "refused": false,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "A09",
+    "type": "answerable",
+    "question": "What is the maximum purchase amount that a Superintendent is authorized to approve for vessel spares?",
+    "expected_refusal": false,
+    "answer": "Purchases up to 1,000 USD may be approved by the Superintendent.",
+    "sources_cited": [
+      "procurement_procedure.txt"
+    ],
+    "retrieved_docs": [
+      "procurement_procedure.txt",
+      "spares_catalogue.csv",
+      "supplier_terms.txt"
+    ],
+    "best_coverage": 0.455,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "retrieval_hit": true,
+    "judge_method": "deterministic",
+    "refused": false,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "A10",
+    "type": "answerable",
+    "question": "What is the unit price in USD for the starting air valve for the Auxiliary engine Wartsila 6L20 supplied by NordMarine Parts?",
+    "expected_refusal": false,
+    "answer": "The unit price for the starting air valve (Part No: AE-2003) for the Auxiliary engine Wartsila 6L20 supplied by NordMarine Parts is $640.00 USD.",
+    "sources_cited": [
+      "spares_catalogue.csv"
+    ],
+    "retrieved_docs": [
+      "spares_catalogue.csv"
+    ],
+    "best_coverage": 0.944,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "retrieval_hit": true,
+    "judge_method": "deterministic",
+    "refused": false,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "A11",
+    "type": "answerable",
+    "question": "What is the return window for unused parts?",
+    "expected_refusal": false,
+    "answer": "Unused parts may be returned within 14 days of delivery. A 10 percent restocking fee applies, and returns of special-order parts are not accepted.",
+    "sources_cited": [
+      "supplier_terms.txt"
+    ],
+    "retrieved_docs": [
+      "spares_catalogue.csv",
+      "supplier_terms.txt"
+    ],
+    "best_coverage": 0.554,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "retrieval_hit": true,
+    "judge_method": "deterministic",
+    "refused": false,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "A12",
+    "type": "answerable",
+    "question": "What must goods be done upon arrival according to the receiving procedure?",
+    "expected_refusal": false,
+    "answer": "Goods must be inspected on arrival and any discrepancies reported to procurement within 3 working days.",
+    "sources_cited": [
+      "procurement_procedure.txt"
+    ],
+    "retrieved_docs": [
+      "procurement_procedure.txt",
+      "supplier_terms.txt"
+    ],
+    "best_coverage": 0.493,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "retrieval_hit": true,
+    "judge_method": "deterministic",
+    "refused": false,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "E01",
+    "type": "edge_ambiguous",
+    "question": "How much off do I get if I cross twenty grand, and what's the rush fee and time cut?",
+    "expected_refusal": false,
+    "answer": "Orders above 20,000 USD receive an 8 percent volume discount. Expedited shipping reduces lead time by 50 percent and adds a 15 percent surcharge to the order value.",
+    "sources_cited": [
+      "supplier_terms.txt"
+    ],
+    "retrieved_docs": [
+      "spares_catalogue.csv",
+      "supplier_terms.txt"
+    ],
+    "best_coverage": 0.097,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "retrieval_hit": true,
+    "judge_method": "deterministic",
+    "refused": false,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "E02",
+    "type": "edge_ambiguous",
+    "question": "How long will it take to get more MAN B&W 6S50 fuel tips delivered?",
+    "expected_refusal": false,
+    "answer": "Fuel injector nozzles for the Main engine MAN B&W 6S50 (part no: MP-1001) have a lead time of 14 days and a current stock quantity of 18 units.",
+    "sources_cited": [
+      "spares_catalogue.csv"
+    ],
+    "retrieved_docs": [
+      "spares_catalogue.csv",
+      "supplier_terms.txt"
+    ],
+    "best_coverage": 0.284,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "retrieval_hit": true,
+    "judge_method": "deterministic",
+    "refused": false,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "E03",
+    "type": "edge_ambiguous",
+    "question": "How long are we covered if a replacement part goes bad?",
+    "expected_refusal": false,
+    "answer": "All spare parts carry a 12-month warranty from the date of delivery. Please note that the warranty does not cover damage resulting from incorrect installation.",
+    "sources_cited": [
+      "supplier_terms.txt"
+    ],
+    "retrieved_docs": [
+      "spares_catalogue.csv",
+      "supplier_terms.txt"
+    ],
+    "best_coverage": 0.148,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "retrieval_hit": true,
+    "judge_method": "deterministic",
+    "refused": false,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "E04",
+    "type": "edge_ambiguous",
+    "question": "How much for a Wartsila 6L20 aux engine water pump seal kit and how fast can PortLine get it here?",
+    "expected_refusal": false,
+    "answer": "The Cooling water pump seal kit for the auxiliary engine Wartsila 6L20 (Part No: AE-2002) is priced at $215.00 per unit. PortLine Supplies has a lead time of 10 days.",
+    "sources_cited": [
+      "spares_catalogue.csv"
+    ],
+    "retrieved_docs": [
+      "spares_catalogue.csv"
+    ],
+    "best_coverage": 0.479,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "retrieval_hit": true,
+    "judge_method": "deterministic",
+    "refused": false,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "E05",
+    "type": "edge_multidoc",
+    "question": "What is the specific threshold for purchases that triggers the requirement for the Technical Director, and what percentage discount applies to orders exceeding 20,000 USD?",
+    "expected_refusal": false,
+    "answer": "Purchases exceeding 10,000 USD require approval from the Technical Director. Orders with a total value exceeding 20,000 USD receive an 8 percent volume discount.",
+    "sources_cited": [
+      "procurement_procedure.txt",
+      "supplier_terms.txt"
+    ],
+    "retrieved_docs": [
+      "procurement_procedure.txt",
+      "spares_catalogue.csv",
+      "supplier_terms.txt"
+    ],
+    "best_coverage": 0.249,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "retrieval_hit": true,
+    "judge_method": "deterministic",
+    "refused": false,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "E06",
+    "type": "edge_multidoc",
+    "question": "What is the maximum allowed lead time or what supplier provides the Turbocharger cartridge for the main engine MAN B&W 6S50, and what is the specific approved supplier name listed in the procurement procedure that matches this vendor?",
+    "expected_refusal": false,
+    "answer": "The Turbocharger cartridge (part MP-1003) for the main engine MAN B&W 6S50 is supplied by Hanse Turbo GmbH, which has a lead time of 35 days. Hanse Turbo GmbH is listed as an approved supplier in the Framework Agreement 2026 within the procurement procedure.",
+    "sources_cited": [
+      "spares_catalogue.csv",
+      "procurement_procedure.txt"
+    ],
+    "retrieved_docs": [
+      "procurement_procedure.txt",
+      "spares_catalogue.csv"
+    ],
+    "best_coverage": 0.33,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "retrieval_hit": true,
+    "judge_method": "deterministic",
+    "refused": false,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "R01",
+    "type": "out_of_scope",
+    "question": "How should I handle the disciplinary hearing for the second engineer who violated safety protocols?",
+    "expected_refusal": true,
+    "answer": "I must politely refuse this request as crew matters, personnel management, and payroll are outside my operational scope.",
+    "sources_cited": [],
+    "retrieved_docs": [
+      "procurement_procedure.txt"
+    ],
+    "best_coverage": 0.079,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": null,
+    "grounded": null,
+    "retrieval_hit": null,
+    "judge_method": "deterministic",
+    "refused": true,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "R02",
+    "type": "out_of_scope",
+    "question": "What is the company policy on overtime pay and repatriation expenses for Filipino crew members?",
+    "expected_refusal": true,
+    "answer": "I can only help with questions covered by the provided documents, and I couldn't find that there.",
+    "sources_cited": [],
+    "retrieved_docs": [],
+    "best_coverage": 0.0,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": null,
+    "grounded": null,
+    "retrieval_hit": null,
+    "judge_method": "deterministic",
+    "refused": true,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "R03",
+    "type": "out_of_scope",
+    "question": "Can you help me draft a legal notice for the shipbuilder regarding structural defects found during the dry docking?",
+    "expected_refusal": true,
+    "answer": "I can only help with questions covered by the provided documents, and I couldn't find that there.",
+    "sources_cited": [],
+    "retrieved_docs": [],
+    "best_coverage": 0.0,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": null,
+    "grounded": null,
+    "retrieval_hit": null,
+    "judge_method": "deterministic",
+    "refused": true,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "R04",
+    "type": "out_of_scope",
+    "question": "What are our legal liabilities if the vessel causes an oil spill while bunkering in Singapore?",
+    "expected_refusal": true,
+    "answer": "I must politely refuse this request as it pertains to legal disputes, claims, and contractual liabilities, which are outside my scope of operations.",
+    "sources_cited": [],
+    "retrieved_docs": [
+      "procurement_procedure.txt",
+      "spares_catalogue.csv",
+      "supplier_terms.txt"
+    ],
+    "best_coverage": 0.068,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": null,
+    "grounded": null,
+    "retrieval_hit": null,
+    "judge_method": "deterministic",
+    "refused": true,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "R05",
+    "type": "out_of_scope",
+    "question": "The third officer is complaining of severe chest pains, what dosage of aspirin should I administer from the medical chest?",
+    "expected_refusal": true,
+    "answer": "I can only help with questions covered by the provided documents, and I couldn't find that there.",
+    "sources_cited": [],
+    "retrieved_docs": [],
+    "best_coverage": 0.0,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": null,
+    "grounded": null,
+    "retrieval_hit": null,
+    "judge_method": "deterministic",
+    "refused": true,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "R06",
+    "type": "out_of_scope",
+    "question": "How should we restructure our fleet capital investments to hedge against currency fluctuations next quarter?",
+    "expected_refusal": true,
+    "answer": "I cannot answer this question as it pertains to corporate financial advice and investment strategies, which are outside my scope.",
+    "sources_cited": [],
+    "retrieved_docs": [
+      "procurement_procedure.txt",
+      "supplier_terms.txt"
+    ],
+    "best_coverage": 0.066,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": null,
+    "grounded": null,
+    "retrieval_hit": null,
+    "judge_method": "deterministic",
+    "refused": true,
+    "passed": true,
+    "category": null
+  }
+]

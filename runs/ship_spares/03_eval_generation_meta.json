@@ -1,6 +1,6 @@
 {
   "seed": 7,
-  "generator_model": "openai/gpt-oss-20b",
+  "generator_model": "gemini-3.5-flash-lite",
   "prompts": [
     "evalgen_answerable",
     "evalgen_ambiguous",
@@ -8,17 +8,12 @@
     "evalgen_refusal"
   ],
   "n_cases": 24,
-  "n_rejected_candidates": 2,
+  "n_rejected_candidates": 1,
   "rejected": [
     {
       "type": "answerable",
       "chunk": "supplier_terms.txt#1",
       "reason": "bad question"
-    },
-    {
-      "type": "edge_multidoc",
-      "chunk": "procurement_procedure.txt#3+spares_catalogue.csv#2",
-      "reason": "bad fact"
     }
   ],
   "warning": null

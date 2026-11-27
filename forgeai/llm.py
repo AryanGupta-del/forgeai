@@ -26,6 +26,13 @@ class LLM:
             self.url = os.getenv("OLLAMA_URL", "http://localhost:11434") + "/v1/chat/completions"
             self.key = "ollama"
             dflt = {"gen": "llama3.2:3b", "judge": "qwen2.5:7b"}[role]
+        elif self.provider == "openai":      # any OpenAI-compatible endpoint (Gemini, Cerebras, OpenRouter, ...)
+            base = os.getenv("FORGE_BASE_URL", "").rstrip("/")
+            if not base:
+                raise LLMError("FORGE_BASE_URL is not set (e.g. https://generativelanguage.googleapis.com/v1beta/openai)")
+            self.url = base + "/chat/completions"
+            self.key = os.getenv("FORGE_API_KEY", "")
+            dflt = {"gen": "", "judge": ""}[role]
         elif self.provider == "mock":
             self.url, self.key, dflt = "", "", "mock"
         else:
@@ -33,6 +40,8 @@ class LLM:
         self.model = os.getenv("FORGE_MODEL" if role == "gen" else "FORGE_JUDGE_MODEL", dflt)
         if self.provider == "groq" and not self.key:
             raise LLMError("GROQ_API_KEY is not set (see .env.example)")
+        if self.provider == "openai" and (not self.key or not self.model):
+            raise LLMError("provider=openai needs FORGE_API_KEY, FORGE_MODEL and FORGE_JUDGE_MODEL")
 
     def chat(self, system, user, temperature=0.2, max_tokens=900, json_mode=False, mock=None):
         if self.provider == "mock":

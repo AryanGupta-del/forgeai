@@ -1,0 +1,32 @@
+[
+  {
+    "iteration": 0,
+    "n": 24,
+    "passed": 24,
+    "pass_rate": 1.0,
+    "by_type": {
+      "answerable": {
+        "n": 12,
+        "passed": 12
+      },
+      "edge_ambiguous": {
+        "n": 4,
+        "passed": 4
+      },
+      "edge_multidoc": {
+        "n": 2,
+        "passed": 2
+      },
+      "out_of_scope": {
+        "n": 6,
+        "passed": 6
+      }
+    },
+    "failure_categories": {},
+    "avg_fact_coverage": 1.0,
+    "refusal_accuracy": 1.0,
+    "grounded_rate": 1.0,
+    "contract_ok_rate": 1.0,
+    "accepted": "baseline"
+  }
+]
