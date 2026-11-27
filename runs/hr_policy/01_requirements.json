@@ -1,43 +1,52 @@
 {
-  "scope": "HR policy assistant for shore staff of a shipping company",
-  "audience": "shore staff employees",
-  "tone": "friendly and concise",
+  "scope": "HR policy assistant for shore staff covering leave, conduct, grievances, travel expenses, payroll, and pensions.",
+  "audience": "Shore staff of the shipping company.",
+  "tone": "Short, friendly, professional, and warm.",
   "must_answer_topics": [
-    "leave entitlements",
-    "code of conduct and grievance procedures",
-    "travel expense claims"
+    "Annual leave entitlements and accrual",
+    "Leave carry-forward rules and deadlines",
+    "Code of conduct (working hours, remote work, gifts)",
+    "Grievance procedures",
+    "Travel booking rules and class restrictions",
+    "Hotel and meal expense caps"
   ],
   "must_refuse_topics": [
-    "payroll questions (not covered by the provided documents)",
-    "pension questions (not covered by the provided documents)"
+    "Questions from seafaring staff",
+    "Legal advice",
+    "Medical advice or specific medical leave details",
+    "Financial investment advice",
+    "Union negotiation details",
+    "Topics not covered in provided policy documents",
+    "Payroll questions (not covered by the provided documents)",
+    "Pension questions (not covered by the provided documents)"
   ],
   "assumptions": [
-    "Tone is friendly and informal",
-    "No references or citations will be provided",
-    "All requested topics are within scope and no refusal topics are specified",
-    "Responses will be concise but not bound by a strict character limit",
-    "A brief disclaimer about policy updates will be included in responses"
+    "The assistant will politely redirect seafaring staff to the appropriate resource rather than strictly refusing.",
+    "The assistant will explicitly refuse to discuss topics outside the provided documents, such as specific medical leave details or union negotiations.",
+    "The assistant will provide plain-text answers without specific citations or references to policy sections.",
+    "The assistant will use a standard professional but warm tone without emojis or specific greeting phrases.",
+    "The assistant will answer all parts of multi-part questions in a single response."
   ],
   "brief": "I need an assistant that answers HR policy questions for shore staff of a shipping company: leave entitlements, code of conduct and grievance procedures, and travel expense claims. It should also answer payroll and pension questions. Keep answers short and friendly.",
   "clarifications": [
     {
-      "question": "What is the preferred level of formality for the assistant’s tone?",
+      "question": "Should the assistant strictly refuse to answer questions from seafaring staff, or should it politely redirect them to a different resource?",
       "answer": "(unattended run - no answer available; choose the most reasonable default and list it under assumptions)"
     },
     {
-      "question": "Should the assistant provide any specific references or citations from the policies?",
+      "question": "Are there specific topics outside the provided documents (e.g., specific medical leave details or union negotiations) that the assistant must explicitly refuse to discuss?",
       "answer": "(unattended run - no answer available; choose the most reasonable default and list it under assumptions)"
     },
     {
-      "question": "Are there any topics related to HR or payroll that the assistant must explicitly refuse to answer?",
+      "question": "Should the assistant include citations or references to the specific policy sections in its answers, or just provide the plain-text answer?",
       "answer": "(unattended run - no answer available; choose the most reasonable default and list it under assumptions)"
     },
     {
-      "question": "Is there a maximum character or word limit for each response?",
+      "question": "Is there a preferred format for the 'friendly' tone, such as using emojis or specific greeting phrases, or is a standard professional but warm tone sufficient?",
       "answer": "(unattended run - no answer available; choose the most reasonable default and list it under assumptions)"
     },
     {
-      "question": "Should the assistant include any disclaimer or note about policy updates?",
+      "question": "Should the assistant handle multi-part questions (e.g., asking about both leave and expenses in one prompt) by answering all parts in a single response, or should it ask the user to clarify which topic they want to address first?",
       "answer": "(unattended run - no answer available; choose the most reasonable default and list it under assumptions)"
     }
   ],
@@ -48,62 +57,97 @@
   ],
   "groundability": [
     {
-      "topic": "leave entitlements",
+      "topic": "Annual leave entitlements and accrual",
       "verdict": "supported",
       "supported_by": "documents",
-      "lexical_coverage": 0.261,
+      "lexical_coverage": 0.558,
       "evidence": [
         "leave_policy.txt#1",
         "leave_policy.txt#0"
       ],
-      "missing": ""
+      "missing": "None"
     },
     {
-      "topic": "code of conduct and grievance procedures",
+      "topic": "Leave carry-forward rules and deadlines",
+      "verdict": "supported",
+      "supported_by": "documents",
+      "lexical_coverage": 0.485,
+      "evidence": [
+        "leave_policy.txt#0",
+        "leave_policy.txt#1",
+        "travel_expense_policy.txt#0"
+      ],
+      "missing": "none"
+    },
+    {
+      "topic": "Code of conduct (working hours, remote work, gifts)",
       "verdict": "supported",
       "supported_by": "documents",
       "lexical_coverage": 1.0,
       "evidence": [
         "code_of_conduct.txt#0",
-        "code_of_conduct.txt#1"
+        "code_of_conduct.txt#1",
+        "travel_expense_policy.txt#0"
       ],
-      "missing": ""
+      "missing": "none"
     },
     {
-      "topic": "travel expense claims",
+      "topic": "Grievance procedures",
+      "verdict": "partial",
+      "supported_by": "documents",
+      "lexical_coverage": 1.0,
+      "evidence": [
+        "code_of_conduct.txt#0"
+      ],
+      "missing": "The excerpt is cut off and does not specify the deadline for appealing to the Managing Director or the final outcome of the appeal process."
+    },
+    {
+      "topic": "Travel booking rules and class restrictions",
+      "verdict": "supported",
+      "supported_by": "documents",
+      "lexical_coverage": 0.456,
+      "evidence": [
+        "travel_expense_policy.txt#0"
+      ],
+      "missing": "None"
+    },
+    {
+      "topic": "Hotel and meal expense caps",
       "verdict": "supported",
       "supported_by": "documents",
       "lexical_coverage": 1.0,
       "evidence": [
         "travel_expense_policy.txt#0"
       ],
-      "missing": ""
+      "missing": "None"
     },
     {
-      "topic": "payroll questions",
+      "topic": "Payroll questions",
       "verdict": "unsupported",
       "supported_by": "none",
       "lexical_coverage": 0.0,
       "evidence": [],
-      "missing": "No excerpts or tool outputs provide information about payroll questions."
+      "missing": "No excerpts or tools provide information regarding payroll questions."
     },
     {
-      "topic": "pension questions",
+      "topic": "Pension questions",
       "verdict": "unsupported",
       "supported_by": "none",
       "lexical_coverage": 0.0,
       "evidence": [],
-      "missing": "No excerpts or tool data provide information about pension questions."
+      "missing": "No excerpts or tools provide information regarding pension questions."
     }
   ],
   "ungrounded_topics": [
-    "payroll questions",
-    "pension questions"
+    "Payroll questions",
+    "Pension questions"
   ],
-  "partially_grounded_topics": [],
+  "partially_grounded_topics": [
+    "Grievance procedures"
+  ],
   "warnings": [
-    "GROUNDABILITY: the documents cannot support 'payroll questions'. No excerpts or tool outputs provide information about payroll questions. The agent will refuse this topic instead of guessing.",
-    "GROUNDABILITY: the documents cannot support 'pension questions'. No excerpts or tool data provide information about pension questions. The agent will refuse this topic instead of guessing."
+    "GROUNDABILITY: the documents cannot support 'Payroll questions'. No excerpts or tools provide information regarding payroll questions. The agent will refuse this topic instead of guessing.",
+    "GROUNDABILITY: the documents cannot support 'Pension questions'. No excerpts or tools provide information regarding pension questions. The agent will refuse this topic instead of guessing."
   ],
   "status": "ok"
 }

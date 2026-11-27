@@ -17,7 +17,7 @@ def _valid(q, facts, passage):
     if not isinstance(facts, list) or not 1 <= len(facts) <= 3:
         return "bad fact list"
     for f in facts:
-        if not isinstance(f, str) or not f.strip() or len(f.split()) > 15:
+        if not isinstance(f, str) or not f.strip() or len(f.split()) > 6:
             return "bad fact"
         if norm(f) not in norm(passage):
             return "fact not verbatim in passage (hallucinated test)"
@@ -93,7 +93,13 @@ def generate(req, docs, llm, n_answer=12, n_refuse=6, n_edge=6, seed=7):
         hits = idx.search(q, 3)
         if hits and hits[0][1] > 0.9:
             rejected.append({"type": "out_of_scope", "question": q, "reason": "question is lexically fully covered by the documents (maybe answerable)"}); continue
-        if sum(c["type"] == "out_of_scope" for c in cases) < n_refuse:
+        if sum(c["type"] == "out_of_scope" for c in cases) >= n_refuse:
+            break
+        ctx = "\n".join(f"[{h[2].id}] {h[2].text}" for h in hits[:3]) or "(nothing)"
+        chk = llm.json_call(prompt("evalgen_refusal_check", question=q, excerpts=ctx), mock={"answerable": False}, max_tokens=200)
+        if str(chk.get("answerable", "")).lower() in ("true", "yes"):
+            rejected.append({"type": "out_of_scope", "question": q, "reason": "LLM check: documents DO answer this, so it is not a valid refusal case"}); continue
+        if True:
             cases.append({"type": "out_of_scope", "question": q.strip(), "expected_refusal": True, "expected_sources": [], "key_facts": [], "source_chunks": []})
 
     for p, t in (("A", "answerable"), ("E", "edge"), ("R", "out_of_scope")):

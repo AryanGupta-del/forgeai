@@ -2,9 +2,9 @@
   "brief": "I need an assistant that answers HR policy questions for shore staff of a shipping company: leave entitlements, code of conduct and grievance procedures, and travel expense claims. It should also answer payroll and pension questions. Keep answers short and friendly.",
   "docs_dir": "demos/hr_policy/docs",
   "provider": "groq",
-  "generator_model": "openai/gpt-oss-20b",
-  "judge_model": "qwen/qwen3.8-27b",
-  "max_iters": 2,
+  "generator_model": "qwen/qwen3.8-27b",
+  "judge_model": "openai/gpt-oss-120b",
+  "max_iters": 3,
   "max_calls": null,
   "interactive": false
 }

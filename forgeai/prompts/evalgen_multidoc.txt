@@ -6,6 +6,6 @@ PASSAGE A (from <<doc_a>>):
 PASSAGE B (from <<doc_b>>):
 """<<passage_b>>"""
 
-Write ONE question that needs facts from BOTH passages to be answered fully. Never mention "passage". Give fact_a (max 12 words, copied EXACTLY from passage A) and fact_b (max 12 words, copied EXACTLY from passage B).
+Write ONE question that needs facts from BOTH passages to be answered fully. Never mention "passage". Give fact_a (an answer value of at most 4 words, such as a number with unit, a name or a deadline, copied EXACTLY from passage A) and fact_b (same, copied EXACTLY from passage B).
 
 Reply with ONLY JSON: {"question": "...", "fact_a": "...", "fact_b": "..."}

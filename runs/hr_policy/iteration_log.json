@@ -4,68 +4,58 @@
       "iteration": 1,
       "category": "wrong_refusal",
       "failures_addressed": [
-        "A07",
         "E02",
-        "E04",
-        "E05",
-        "E06"
+        "E03",
+        "E04"
       ],
       "change_type": "lower_refusal_gate",
       "before": 0.3,
       "after": 0.06,
       "why": "deterministic gate refused answerable questions",
-      "score_before": 0.667,
-      "score_after": 0.667,
+      "score_before": 0.833,
+      "score_after": 0.958,
       "outcome": "kept"
     },
     {
       "iteration": 1,
-      "category": "prompt_defect",
+      "category": "retrieval_miss",
       "failures_addressed": [
-        "A08",
-        "A12",
-        "E03"
+        "E01"
       ],
-      "change_type": "add_rule",
-      "before": null,
-      "after": "Always ensure every fact required by the question is explicitly stated in the answer and cite the source for each fact.",
-      "why": "answer missed facts present in retrieved excerpts",
-      "score_before": 0.667,
-      "score_after": 0.667,
+      "change_type": "enable_query_rewrite",
+      "before": false,
+      "after": true,
+      "why": "needed document not in retrieved top-k; widening/refining retrieval",
+      "score_before": 0.833,
+      "score_after": 0.958,
       "outcome": "kept"
     },
     {
       "iteration": 2,
-      "category": "prompt_defect",
+      "category": "retrieval_miss",
       "failures_addressed": [
-        "A07",
-        "A08",
-        "A12",
-        "E03",
-        "E04",
-        "E05",
-        "E06"
+        "E01"
       ],
-      "change_type": "add_rule",
-      "before": null,
-      "after": "For every factual statement in the answer, explicitly cite the source excerpt that supports it.",
-      "why": "answer missed facts present in retrieved excerpts",
-      "score_before": 0.667,
-      "score_after": 0.667,
+      "change_type": "raise_top_k",
+      "before": 4,
+      "after": 7,
+      "why": "needed document not in retrieved top-k; widening/refining retrieval",
+      "score_before": 0.958,
+      "score_after": 0.958,
       "outcome": "kept"
     },
     {
-      "iteration": 2,
-      "category": "hallucination",
+      "iteration": 3,
+      "category": "retrieval_miss",
       "failures_addressed": [
-        "R04"
+        "E01"
       ],
-      "change_type": "add_rule",
-      "before": null,
-      "after": "If any required fact is not explicitly present in the provided excerpts, refuse to answer.",
-      "why": "answered without support",
-      "score_before": 0.667,
-      "score_after": 0.667,
+      "change_type": "shrink_chunks",
+      "before": 120,
+      "after": 84,
+      "why": "needed document not in retrieved top-k; widening/refining retrieval",
+      "score_before": 0.958,
+      "score_after": 0.958,
       "outcome": "kept"
     }
   ],

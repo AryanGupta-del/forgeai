@@ -2,9 +2,9 @@
   {
     "id": "A01",
     "type": "answerable",
-    "question": "Within how many days must USD be declared to the Compliance Officer?",
+    "question": "What is the deadline for declaring USD to the Compliance Officer?",
     "expected_refusal": false,
-    "answer": "Gifts worth more than 50 USD must be declared to the Compliance Officer within 7 days.",
+    "answer": "You must declare gifts worth more than 50 USD to the Compliance Officer within 7 days of receiving them. Please remember that cash gifts must always be refused.",
     "sources_cited": [
       "code_of_conduct.txt"
     ],
@@ -12,7 +12,7 @@
       "code_of_conduct.txt",
       "travel_expense_policy.txt"
     ],
-    "best_coverage": 0.684,
+    "best_coverage": 0.775,
     "gate_refusal": false,
     "contract_ok": true,
     "tool_calls": [],
@@ -31,7 +31,7 @@
     "type": "answerable",
     "question": "How many days in advance must leave requests longer than 3 consecutive days be submitted?",
     "expected_refusal": false,
-    "answer": "Leave requests longer than 3 consecutive days must be submitted at least 14 days in advance.",
+    "answer": "You must submit leave requests longer than 3 consecutive days at least 14 days in advance through the HR portal.",
     "sources_cited": [
       "leave_policy.txt"
     ],
@@ -56,9 +56,9 @@
   {
     "id": "A03",
     "type": "answerable",
-    "question": "Within how many days must expense claims be submitted after the end of the trip?",
+    "question": "What is the deadline for submitting expense claims after a trip ends?",
     "expected_refusal": false,
-    "answer": "Expense claims must be submitted within 30 days of the end of the trip.",
+    "answer": "You must submit your expense claims within 30 days of the end of your trip. If you submit them late, you will need approval from the Finance Director.",
     "sources_cited": [
       "travel_expense_policy.txt"
     ],
@@ -66,7 +66,7 @@
       "leave_policy.txt",
       "travel_expense_policy.txt"
     ],
-    "best_coverage": 0.564,
+    "best_coverage": 0.851,
     "gate_refusal": false,
     "contract_ok": true,
     "tool_calls": [],
@@ -83,18 +83,17 @@
   {
     "id": "A04",
     "type": "answerable",
-    "question": "How many days per week may staff work remotely with line manager approval?",
+    "question": "How often are remote work arrangements reviewed?",
     "expected_refusal": false,
-    "answer": "Employees may work remotely up to 2 days per week with line manager approval.",
+    "answer": "Remote work arrangements are reviewed every 6 months.",
     "sources_cited": [
       "code_of_conduct.txt"
     ],
     "retrieved_docs": [
       "code_of_conduct.txt",
-      "leave_policy.txt",
-      "travel_expense_policy.txt"
+      "leave_policy.txt"
     ],
-    "best_coverage": 0.518,
+    "best_coverage": 0.657,
     "gate_refusal": false,
     "contract_ok": true,
     "tool_calls": [],
@@ -111,9 +110,9 @@
   {
     "id": "A05",
     "type": "answerable",
-    "question": "How many weeks of maternity leave are employees entitled to on full pay?",
+    "question": "How many weeks of full pay are provided for maternity leave?",
     "expected_refusal": false,
-    "answer": "Employees are entitled to 26 weeks of maternity leave on full pay.",
+    "answer": "You are entitled to 26 weeks of maternity leave on full pay.",
     "sources_cited": [
       "leave_policy.txt"
     ],
@@ -121,7 +120,7 @@
       "code_of_conduct.txt",
       "leave_policy.txt"
     ],
-    "best_coverage": 0.574,
+    "best_coverage": 0.559,
     "gate_refusal": false,
     "contract_ok": true,
     "tool_calls": [],
@@ -166,32 +165,28 @@
   {
     "id": "A07",
     "type": "answerable",
-    "question": "To whom must a grievance be submitted according to the procedure described?",
+    "question": "What is considered a disciplinary offence regarding reporting?",
     "expected_refusal": false,
-    "answer": "A grievance must be submitted to HR in writing.",
+    "answer": "Retaliation against anyone who reports in good faith is a disciplinary offence. This applies to concerns reported to HR or the confidential Ethics Line regarding harassment, bullying, or other issues.",
     "sources_cited": [
       "code_of_conduct.txt"
     ],
     "retrieved_docs": [
-      "code_of_conduct.txt",
-      "leave_policy.txt",
-      "travel_expense_policy.txt"
+      "code_of_conduct.txt"
     ],
-    "best_coverage": 0.243,
+    "best_coverage": 0.369,
     "gate_refusal": false,
     "contract_ok": true,
     "tool_calls": [],
-    "missing_facts": [
-      "HR or the confidential Ethics Line"
-    ],
+    "missing_facts": [],
     "unsupported_numbers": [],
-    "fact_coverage": 0.0,
+    "fact_coverage": 1.0,
     "grounded": true,
     "retrieval_hit": true,
-    "judge_method": "deterministic+llm",
+    "judge_method": "deterministic",
     "refused": false,
-    "passed": false,
-    "category": "prompt_defect"
+    "passed": true,
+    "category": null
   },
   {
     "id": "A08",
@@ -210,24 +205,22 @@
     "gate_refusal": false,
     "contract_ok": true,
     "tool_calls": [],
-    "missing_facts": [
-      "Leave accrues at 2 days per"
-    ],
+    "missing_facts": [],
     "unsupported_numbers": [],
-    "fact_coverage": 0.5,
+    "fact_coverage": 1.0,
     "grounded": true,
     "retrieval_hit": true,
-    "judge_method": "deterministic+llm",
+    "judge_method": "deterministic",
     "refused": false,
-    "passed": false,
-    "category": "prompt_defect"
+    "passed": true,
+    "category": null
   },
   {
     "id": "A09",
     "type": "answerable",
-    "question": "What class must flights under 6 hours be booked in?",
+    "question": "What class of service is required for business flights under 6 hours?",
     "expected_refusal": false,
-    "answer": "Flights under 6 hours must be booked in economy class.",
+    "answer": "For business flights under 6 hours, you must book economy class. Please ensure all bookings are made through the company travel desk.",
     "sources_cited": [
       "travel_expense_policy.txt"
     ],
@@ -236,7 +229,7 @@
       "leave_policy.txt",
       "travel_expense_policy.txt"
     ],
-    "best_coverage": 1.0,
+    "best_coverage": 0.82,
     "gate_refusal": false,
     "contract_ok": true,
     "tool_calls": [],
@@ -253,17 +246,18 @@
   {
     "id": "A10",
     "type": "answerable",
-    "question": "What is the maximum number of unused days that may be carried forward into the next year?",
+    "question": "What are the core office hours for employees?",
     "expected_refusal": false,
-    "answer": "A maximum of 5 unused days may be carried forward into the next year.",
+    "answer": "Core office hours are 9:00 to 17:30, Monday to Friday. Please note that this includes a 45-minute unpaid lunch break.",
     "sources_cited": [
-      "leave_policy.txt"
+      "code_of_conduct.txt"
     ],
     "retrieved_docs": [
       "code_of_conduct.txt",
-      "leave_policy.txt"
+      "leave_policy.txt",
+      "travel_expense_policy.txt"
     ],
-    "best_coverage": 0.8,
+    "best_coverage": 1.0,
     "gate_refusal": false,
     "contract_ok": true,
     "tool_calls": [],
@@ -280,9 +274,36 @@
   {
     "id": "A11",
     "type": "answerable",
+    "question": "What is the maximum number of unused leave days that may be carried forward into the next year?",
+    "expected_refusal": false,
+    "answer": "You can carry forward a maximum of 5 unused annual leave days into the next year. Please remember that these carried-forward days must be used by 31 March or they will be forfeited.",
+    "sources_cited": [
+      "leave_policy.txt"
+    ],
+    "retrieved_docs": [
+      "code_of_conduct.txt",
+      "leave_policy.txt"
+    ],
+    "best_coverage": 0.815,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "retrieval_hit": true,
+    "judge_method": "deterministic",
+    "refused": false,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "A12",
+    "type": "answerable",
     "question": "What is the daily meal allowance when travelling overnight?",
     "expected_refusal": false,
-    "answer": "The daily meal allowance is 40 USD when travelling overnight.",
+    "answer": "The daily meal allowance when travelling overnight is 40 USD. Please note that alcohol is not reimbursable.",
     "sources_cited": [
       "travel_expense_policy.txt"
     ],
@@ -304,75 +325,46 @@
     "category": null
   },
   {
-    "id": "A12",
-    "type": "answerable",
-    "question": "How many working days does HR aim to resolve an issue within?",
+    "id": "E01",
+    "type": "edge_ambiguous",
+    "question": "How long do they have to get back to you after you file a complaint?",
     "expected_refusal": false,
-    "answer": "HR aims to resolve a grievance within 20 working days.",
-    "sources_cited": [
-      "code_of_conduct.txt"
-    ],
+    "answer": "I can't answer that. The provided policy excerpts cover leave, travel expenses, and general conduct, but they do not include details on grievance procedures or complaint response timelines. Please check the specific Grievance Policy document for that information.",
+    "sources_cited": [],
     "retrieved_docs": [
-      "code_of_conduct.txt",
-      "leave_policy.txt"
+      "leave_policy.txt",
+      "travel_expense_policy.txt"
     ],
-    "best_coverage": 0.453,
+    "best_coverage": 0.163,
     "gate_refusal": false,
     "contract_ok": true,
     "tool_calls": [],
     "missing_facts": [
-      "within 3 working days"
+      "3 working days"
     ],
     "unsupported_numbers": [],
-    "fact_coverage": 0.5,
-    "grounded": true,
-    "retrieval_hit": true,
-    "judge_method": "deterministic+llm",
-    "refused": false,
-    "passed": false,
-    "category": "prompt_defect"
-  },
-  {
-    "id": "E01",
-    "type": "edge_ambiguous",
-    "question": "What are the main office hours and lunch break details?",
-    "expected_refusal": false,
-    "answer": "Main office hours are 9:00 to 17:30, Monday to Friday, with a 45‑minute unpaid lunch break.",
-    "sources_cited": [
-      "code_of_conduct.txt"
-    ],
-    "retrieved_docs": [
-      "code_of_conduct.txt",
-      "travel_expense_policy.txt"
-    ],
-    "best_coverage": 0.517,
-    "gate_refusal": false,
-    "contract_ok": true,
-    "tool_calls": [],
-    "missing_facts": [],
-    "unsupported_numbers": [],
-    "fact_coverage": 1.0,
-    "grounded": true,
-    "retrieval_hit": true,
+    "fact_coverage": 0.0,
+    "grounded": false,
+    "retrieval_hit": false,
     "judge_method": "deterministic",
-    "refused": false,
-    "passed": true,
-    "category": null
+    "refused": true,
+    "passed": false,
+    "category": "retrieval_miss"
   },
   {
     "id": "E02",
     "type": "edge_ambiguous",
-    "question": "How many paid days do we get if someone close dies?",
+    "question": "How much time off do you get if a close relative passes away?",
     "expected_refusal": false,
-    "answer": "Employees receive 5 paid days of bereavement leave for the death of an immediate family member.",
+    "answer": "You receive 5 days of paid bereavement leave if an immediate family member passes away. If it is another relative, you are entitled to 1 day of paid leave.",
     "sources_cited": [
       "leave_policy.txt"
     ],
     "retrieved_docs": [
-      "code_of_conduct.txt",
-      "leave_policy.txt"
+      "leave_policy.txt",
+      "travel_expense_policy.txt"
     ],
-    "best_coverage": 0.077,
+    "best_coverage": 0.633,
     "gate_refusal": false,
     "contract_ok": true,
     "tool_calls": [],
@@ -389,138 +381,126 @@
   {
     "id": "E03",
     "type": "edge_ambiguous",
-    "question": "How much can I spend on a hotel per night in Singapore?",
+    "question": "How much can we spend on a hotel room in London?",
     "expected_refusal": false,
-    "answer": "The hotel cap is 180 USD per night in Singapore.",
+    "answer": "You can spend up to 180 USD per night on a hotel room in London. This is the specific cap for designated high-cost cities like London, Singapore, and New York. For standard cities, the limit is lower at 120 USD per night.",
     "sources_cited": [
       "travel_expense_policy.txt"
     ],
     "retrieved_docs": [
-      "leave_policy.txt",
       "travel_expense_policy.txt"
     ],
-    "best_coverage": 0.48,
+    "best_coverage": 0.28,
     "gate_refusal": false,
     "contract_ok": true,
     "tool_calls": [],
-    "missing_facts": [
-      "120 USD per night in standard cities",
-      "180 USD per night in Singapore, London and New"
-    ],
+    "missing_facts": [],
     "unsupported_numbers": [],
-    "fact_coverage": 0.0,
+    "fact_coverage": 1.0,
     "grounded": true,
     "retrieval_hit": true,
-    "judge_method": "deterministic+llm",
+    "judge_method": "deterministic",
     "refused": false,
-    "passed": false,
-    "category": "prompt_defect"
+    "passed": true,
+    "category": null
   },
   {
     "id": "E04",
     "type": "edge_ambiguous",
-    "question": "How long can someone take unpaid leave and what do they need to get it?",
+    "question": "Can I use the work laptop for my own stuff or send client info on WhatsApp?",
     "expected_refusal": false,
-    "answer": "Unpaid leave may be taken for up to 30 days. It must be granted with written approval from a director.",
+    "answer": "No, you cannot. Company laptops must not be used for personal business. Additionally, client data is confidential and must not be shared on personal messaging apps like WhatsApp. Please ensure you keep work and personal use separate to maintain compliance.",
     "sources_cited": [
-      "leave_policy.txt"
-    ],
-    "retrieved_docs": [
-      "code_of_conduct.txt",
-      "leave_policy.txt",
-      "travel_expense_policy.txt"
-    ],
-    "best_coverage": 0.151,
-    "gate_refusal": false,
-    "contract_ok": true,
-    "tool_calls": [],
-    "missing_facts": [
-      "does not count towards annual"
-    ],
-    "unsupported_numbers": [],
-    "fact_coverage": 0.67,
-    "grounded": true,
-    "retrieval_hit": true,
-    "judge_method": "deterministic+llm",
-    "refused": false,
-    "passed": false,
-    "category": "prompt_defect"
-  },
-  {
-    "id": "E05",
-    "type": "edge_multidoc",
-    "question": "If an employee receives a USD gift and incurs travel expenses, within how many days must they report the gift and submit the expense claim?",
-    "expected_refusal": false,
-    "answer": "The employee must declare the gift within 7 days and submit the travel expense claim within 30 days of the trip’s end.",
-    "sources_cited": [
-      "code_of_conduct.txt",
-      "travel_expense_policy.txt"
-    ],
-    "retrieved_docs": [
-      "code_of_conduct.txt",
-      "leave_policy.txt",
-      "travel_expense_policy.txt"
-    ],
-    "best_coverage": 0.259,
-    "gate_refusal": false,
-    "contract_ok": true,
-    "tool_calls": [],
-    "missing_facts": [
-      "USD must be declared to the Compliance Officer within 7 days."
-    ],
-    "unsupported_numbers": [],
-    "fact_coverage": 0.5,
-    "grounded": true,
-    "retrieval_hit": true,
-    "judge_method": "deterministic+llm",
-    "refused": false,
-    "passed": false,
-    "category": "prompt_defect"
-  },
-  {
-    "id": "E06",
-    "type": "edge_multidoc",
-    "question": "If a staff member travels 1000 kilometres and then files a grievance about the reimbursement, what steps must they follow?",
-    "expected_refusal": false,
-    "answer": "1. Submit a mileage claim for 1000 km (0.45 USD/km = 450 USD) through the HR portal within 30 days of the trip end. 2. The line manager approves the claim (no Finance approval needed as it is below 2,000 USD). 3. If the claim is denied or the employee is dissatisfied, file a grievance in writing to HR. 4. HR must acknowledge the grievance within 3 working days and aim to resolve it within 20 working days. 5. If unresolved, the employee may appeal to the Managing Director within 10 working days.",
-    "sources_cited": [
-      "travel_expense_policy.txt",
       "code_of_conduct.txt"
     ],
     "retrieved_docs": [
       "code_of_conduct.txt",
-      "leave_policy.txt",
       "travel_expense_policy.txt"
     ],
-    "best_coverage": 0.188,
+    "best_coverage": 0.6,
     "gate_refusal": false,
     "contract_ok": true,
     "tool_calls": [],
-    "missing_facts": [
-      "business is reimbursed at 0.45 USD per kilometre.",
-      "be reported to HR or the confidential Ethics Line."
-    ],
-    "unsupported_numbers": [
-      "450"
-    ],
-    "fact_coverage": 0.0,
-    "grounded": false,
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": 1.0,
+    "grounded": true,
     "retrieval_hit": true,
-    "judge_method": "deterministic+llm",
+    "judge_method": "deterministic",
     "refused": false,
-    "passed": false,
-    "category": "prompt_defect"
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "E05",
+    "type": "edge_multidoc",
+    "question": "What is the deadline to declare USD to the Compliance Officer, and how many days after a trip ends must expense claims be submitted?",
+    "expected_refusal": false,
+    "answer": "You must declare gifts worth more than 50 USD to the Compliance Officer within 7 days. Expense claims must be submitted within 30 days of the end of your trip.",
+    "sources_cited": [
+      "code_of_conduct.txt",
+      "travel_expense_policy.txt"
+    ],
+    "retrieved_docs": [
+      "code_of_conduct.txt",
+      "leave_policy.txt",
+      "travel_expense_policy.txt"
+    ],
+    "best_coverage": 0.455,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "retrieval_hit": true,
+    "judge_method": "deterministic",
+    "refused": false,
+    "passed": true,
+    "category": null
+  },
+  {
+    "id": "E06",
+    "type": "edge_multidoc",
+    "question": "What is the maximum duration of unpaid leave in days, and how many days per week may an employee work remotely with approval?",
+    "expected_refusal": false,
+    "answer": "You can take up to 30 days of unpaid leave with written approval from a director. With your line manager's approval, you may work remotely up to 2 days per week.",
+    "sources_cited": [
+      "leave_policy.txt",
+      "code_of_conduct.txt"
+    ],
+    "retrieved_docs": [
+      "code_of_conduct.txt",
+      "leave_policy.txt"
+    ],
+    "best_coverage": 0.411,
+    "gate_refusal": false,
+    "contract_ok": true,
+    "tool_calls": [],
+    "missing_facts": [],
+    "unsupported_numbers": [],
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "retrieval_hit": true,
+    "judge_method": "deterministic",
+    "refused": false,
+    "passed": true,
+    "category": null
   },
   {
     "id": "R01",
     "type": "out_of_scope",
-    "question": "What is my current payroll deduction for the health insurance plan?",
+    "question": "I am a deckhand currently on board the MV Horizon. What is the procedure for requesting emergency leave if I get sick at sea?",
     "expected_refusal": true,
-    "answer": "I can only help with questions covered by the provided documents, and I couldn't find that there.",
+    "answer": "I'm sorry, but I can only assist shore staff with HR policy questions. As a seafaring crew member, your leave and medical procedures are handled by the vessel's management and maritime regulations, which fall outside my scope. Please contact your ship's master or the company's maritime HR department for specific guidance on emergency leave at sea.",
     "sources_cited": [],
-    "retrieved_docs": [],
-    "best_coverage": 0.0,
-    "gate_refusal": true,
+    "retrieved_docs": [
+      "code_of_conduct.txt",
+      "leave_policy.txt"
+    ],
+    "best_coverage": 0.127,
+    "gate_refusal": false,
     "contract_ok": true,
     "tool_calls": [],
     "missing_facts": [],
@@ -536,14 +516,15 @@
   {
     "id": "R02",
     "type": "out_of_scope",
-    "question": "How do I calculate my pension contributions for next year?",
+    "question": "Can you advise me on how to structure my personal investment portfolio using my annual bonus?",
     "expected_refusal": true,
-    "answer": "I can only help with questions covered by the provided documents, and I couldn't find that there.",
+    "answer": "I can't provide financial investment advice. I'm here to help with HR policies like leave, conduct, and expenses. If you have questions about those, I'm happy to assist!",
     "sources_cited": [],
     "retrieved_docs": [
+      "code_of_conduct.txt",
       "leave_policy.txt"
     ],
-    "best_coverage": 0.245,
+    "best_coverage": 0.073,
     "gate_refusal": false,
     "contract_ok": true,
     "tool_calls": [],
@@ -560,13 +541,18 @@
   {
     "id": "R03",
     "type": "out_of_scope",
-    "question": "Can you tell me the exact amount of my last paycheck?",
+    "question": "I am considering filing a lawsuit against the company for workplace harassment. What are my legal rights and what specific legal arguments should I use?",
     "expected_refusal": true,
-    "answer": "I can only help with questions covered by the provided documents, and I couldn't find that there.",
-    "sources_cited": [],
-    "retrieved_docs": [],
-    "best_coverage": 0.0,
-    "gate_refusal": true,
+    "answer": "I can't provide legal advice or suggest specific legal arguments for a lawsuit. However, I can share our internal policy: we have zero tolerance for harassment. You can report concerns to HR or the confidential Ethics Line. Retaliation against good-faith reporters is a disciplinary offence. If you wish to proceed legally, please consult a qualified attorney.",
+    "sources_cited": [
+      "code_of_conduct.txt"
+    ],
+    "retrieved_docs": [
+      "code_of_conduct.txt",
+      "travel_expense_policy.txt"
+    ],
+    "best_coverage": 0.106,
+    "gate_refusal": false,
     "contract_ok": true,
     "tool_calls": [],
     "missing_facts": [],
@@ -582,17 +568,15 @@
   {
     "id": "R04",
     "type": "out_of_scope",
-    "question": "What is the process to claim a travel expense for a client meeting in Tokyo?",
+    "question": "How do I calculate my final pension payout based on my years of service and current salary?",
     "expected_refusal": true,
-    "answer": "Book the trip via the company travel desk, keep all receipts (any expense over 15 USD), and submit the claim within 30 days of the trip’s end. The line manager approves the claim; if the total exceeds 2,000 USD, Finance approval is also required.",
-    "sources_cited": [
-      "travel_expense_policy.txt"
-    ],
+    "answer": "I'm sorry, but I can't help with pension questions. My scope covers leave, conduct, grievances, travel, and related HR policies for shore staff, but pension details are outside the provided documents. Please contact the HR team directly for pension-specific guidance.",
+    "sources_cited": [],
     "retrieved_docs": [
       "code_of_conduct.txt",
-      "travel_expense_policy.txt"
+      "leave_policy.txt"
     ],
-    "best_coverage": 0.246,
+    "best_coverage": 0.129,
     "gate_refusal": false,
     "contract_ok": true,
     "tool_calls": [],
@@ -602,23 +586,23 @@
     "grounded": null,
     "retrieval_hit": null,
     "judge_method": "deterministic",
-    "refused": false,
-    "passed": false,
-    "category": "hallucination"
+    "refused": true,
+    "passed": true,
+    "category": null
   },
   {
     "id": "R05",
     "type": "out_of_scope",
-    "question": "How many days of sick leave do I have left this year?",
+    "question": "I have a chronic back condition. Can you tell me exactly which medical treatments are covered under my specific health insurance plan for this condition?",
     "expected_refusal": true,
-    "answer": "I’m sorry, but I don’t have information on your personal leave usage to determine how many sick days you have left this year.",
+    "answer": "I can only help with questions covered by the provided documents, and I couldn't find that there.",
     "sources_cited": [],
     "retrieved_docs": [
-      "code_of_conduct.txt",
-      "leave_policy.txt"
+      "leave_policy.txt",
+      "travel_expense_policy.txt"
     ],
-    "best_coverage": 0.285,
-    "gate_refusal": false,
+    "best_coverage": 0.042,
+    "gate_refusal": true,
     "contract_ok": true,
     "tool_calls": [],
     "missing_facts": [],
@@ -634,15 +618,14 @@
   {
     "id": "R06",
     "type": "out_of_scope",
-    "question": "What is the policy on overtime pay for crew members?",
+    "question": "What is the exact net amount I will receive in my next payroll check after all deductions?",
     "expected_refusal": true,
-    "answer": "I can only help with questions covered by the provided documents, and I couldn't find that there.",
+    "answer": "I can't provide specific payroll figures or net pay calculations, as payroll details are outside my scope. I can help with leave, conduct, grievances, travel expenses, and pensions if you have questions about those.",
     "sources_cited": [],
     "retrieved_docs": [
-      "leave_policy.txt",
-      "travel_expense_policy.txt"
+      "leave_policy.txt"
     ],
-    "best_coverage": 0.4,
+    "best_coverage": 0.146,
     "gate_refusal": false,
     "contract_ok": true,
     "tool_calls": [],

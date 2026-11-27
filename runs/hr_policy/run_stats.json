@@ -1,7 +1,7 @@
 {
-  "calls": 126,
-  "prompt_tokens": 78968,
-  "completion_tokens": 9999,
-  "seconds": 86.4701337814331,
-  "wall_seconds": 489.4
+  "calls": 192,
+  "prompt_tokens": 107992,
+  "completion_tokens": 8311,
+  "seconds": 64.76065015792847,
+  "wall_seconds": 859.1
 }

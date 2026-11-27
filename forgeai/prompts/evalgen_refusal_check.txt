@@ -1,0 +1,8 @@
+You are checking a test case. Decide whether the QUESTION can be fully answered using ONLY the EXCERPTS below. Be strict: if the excerpts do not state the specific facts the question asks for (even if they cover a related topic), answerable is false.
+
+QUESTION: <<question>>
+
+EXCERPTS:
+<<excerpts>>
+
+Reply with ONLY JSON: {"answerable": true | false}

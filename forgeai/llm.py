@@ -69,10 +69,12 @@ class LLM:
                     body.pop("reasoning_effort", None)
                     continue
                 if e.code in (429, 500, 502, 503):
+                    print(f"  [llm] HTTP {e.code} attempt {attempt+1}/6: {detail}", flush=True)
                     time.sleep(min(30, 2 ** attempt * 2))
                     continue
                 raise LLMError(f"HTTP {e.code}: {detail}")
-            except (urllib.error.URLError, TimeoutError):
+            except (urllib.error.URLError, TimeoutError) as e:
+                print(f"  [llm] network error attempt {attempt+1}/6: {e}", flush=True)
                 time.sleep(2 ** attempt)
         raise LLMError("LLM call failed after retries")
 
